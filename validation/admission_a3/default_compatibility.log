@@ -1,0 +1,25 @@
+PASS immediate frozen
+PASS immediate single_A
+PASS immediate single_B
+PASS immediate majority
+PASS immediate confidence
+PASS immediate reliability
+PASS immediate recent_reliability
+PASS immediate hybrid
+PASS delayed frozen
+PASS delayed single_A
+PASS delayed single_B
+PASS delayed majority
+PASS delayed confidence
+PASS delayed reliability
+PASS delayed recent_reliability
+PASS delayed hybrid
+PASS competence_shift frozen
+PASS competence_shift single_A
+PASS competence_shift single_B
+PASS competence_shift majority
+PASS competence_shift confidence
+PASS competence_shift reliability
+PASS competence_shift recent_reliability
+PASS competence_shift hybrid
+PASS 24 a2 historical runs reproduced

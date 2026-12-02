@@ -1,0 +1,23 @@
+# Python API and experimental protocol
+
+Install `.[validation]` to run the bundled examples and tests; install `.[iefs]` for interpretability. Python import is `hefs`. Distribution name: `human-guided-evolving-fuzzy-systems`. See the release status for availability.
+
+- `EFNNGen`, `EFNCU`, `EFNCExp`: unchanged native educational APIs. `capabilities(model)` identifies audited exact model type and supported feedback.
+- `HITLSession(model, max_queries=None, record_inputs=False)`: accepts a fresh model, no external mutations. `fit(X,y,uncertainty=None)` one clean or declared bootstrap. Use integer 0/1 targets (one-dimensional); inputs normalized with bootstrap-fitted transforms only. `predict(x)` creates a `Prediction(observation_id, label, score, model_revision)`. `explanation()` returns a copied pre-update explanation. `update(FeedbackEvent(...))` closes the observation; `skip(id, reason=...)` closes without native update. IDs begin at zero after bootstrap. `ledger`, `summary()`, `export_report(new_dir)` expose audit data. Input values omitted by default; rule parameters and labels are still sensitive for real data.
+- `FeedbackEvent`: label 0, 1 or None (abstention); declared uncertainty 0–0.5 or None, source human/simulated/dataset, optional pseudonymous annotator and supplied duration. Missing uncertainty interpreted as 0 and recorded as missing. Real humans may not have calibrated uncertainty. A requested abstention consumes one query, but does not update the learner. A skipped observation consumes none. Query budget is a synchronous response budget, not an asynchronous request queue.
+- `ExpertRule`: center, positive sigma, impact weights, binary label, AND/OR, source and optional cost. `session.add_expert_rule(spec)` before bootstrap or between completed observations; only EFNC-Exp. It cannot change existing protected rules. Track authoring cost separately from annotation count. Gen preservation is automatic. No deletion or revision functionality yet.
+- `SimulatedExpert(observed, uncertainty, abstain=...)`: indexed by online observation ID. `from_truth` pre-generates conditional noise and abstentions. In simulations, never use actual clean truth to choose queries or fit a noisy-label learner; keep evaluation labels separate. Duplicate simulated requests are rejected.
+- `AllLabels`, `RandomBudget(horizon, queries, seed)`, `MarginBudget(threshold)`: only accept a prediction and budget. Random quota is selected ex ante. Margin is the magnitude of the raw signed score, not a calibrated probability. Respect actual queried counts and warm-up cost when comparing strategies.
+- `register_iefs_adapters()`: returns IEFS registry with three exact class plugins. Or use `AdapterRegistry().load_plugin('hefs-exp')` after local install. `HEFSSnapshotAdapter` returns independent frozen rules. Use `check_fidelity` against `model.predict_one` and native score vector `[-model.score(x), model.score(x)]`. IEFS geometry metrics are not equivalent to actual fuzzy activation; report both. SODA plane IDs may disappear/reappear, so do not equate repeated IDs with uninterrupted lineage.
+
+## Fair experiments
+
+Predict before feedback; apply the same ex ante observation sequence, warm-up, annotation realization, query budget and seeds. Compare clean labels as a privileged reference, no-feedback, random and selective conditions. Rule budgets and explicit expert priors count separately. Record actual query count rather than the allowed maximum. Report uncertainty of aggregate results across seeds; three seeds do not establish significance. Evaluate rule protection, coverage, distinguishability, consistency and local fidelity independently of performance. Never use post-update predictions on the same observation as online accuracy.
+
+## Real human studies
+
+The simulated annotation model is not a validated description of actual people. Use informed consent, appropriate ethics review, pseudonymous expert IDs, a predeclared task and timing protocol, and access controls for real data. Measure subjective clarity and effort separately from model fidelity. No clinical-use claim. Do not upload personal data or unrestricted feedback logs to public repositories.
+
+## Generalized event-time protocol (a2)
+
+The original `HITLSession` remains synchronous. For multiple independent outstanding annotation requests, use `PanelSession`, `AnnotationRequest`, `VoteAggregator`, `ExpertProfile` and `SimulatedPanel`. See the [complete panel protocol](PANEL_PROTOCOL.md) for precise timing, cost, reliability and aggregation contracts and [extending HEFS](EXTENDING_HEFS.md) for custom learners. In this API, a budget is charged when issuing each annotation request, not when receiving feedback.

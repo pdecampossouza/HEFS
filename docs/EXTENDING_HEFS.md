@@ -1,0 +1,17 @@
+# Extension contract and a possible MSc research project
+
+`LearnerAdapter` decouples the generalized panel protocol from specific model equations. A new adapter declares its native score semantics, binary prediction, number of features and feedback capabilities. It must use a fresh learner; implement `fit(X,y,uncertainty)`, `predict(x) -> (label, score)`, `learn(x,label,uncertainty)`, `state() -> {"updates": int, ...}`. State must be JSON-safe, include an honest update counter, and capture all relevant state needed to test prediction purity. A native update increments that counter exactly once; an optional `protected_sha256` must remain unchanged across ordinary learning. Score is finite and model-native; it is not required to be a calibrated probability. `snapshot()`, `explain(x)` and `add_expert_rule(spec)` are optional; advertise rule insertion only when implemented and validated. No nonzero uncertainty is delivered to an adapter that does not support it. Use the existing native adapter for Gen/U/Exp rather than duplicating their math. IEFS compatibility requires a separate snapshot plugin and independent fidelity tests. A small non-fuzzy [perceptron demonstration](../examples/custom_adapter.py) proves the protocol has an extension seam; it is not a scientific benchmark.
+
+## Deferred student task: EFNN-Act
+
+The existing EFNN-Act in IEFS is not integrated into PanelSession yet. Do not simply call its `step(x, oracle)` after a panel returns a label: that can change the original query decision or reveal the label at the wrong time. The query gate is based on cloud novelty and specificity change and has model-specific shadow statistics. An MSc integration should separate prediction, query proposal, geometry commit and supervised update, with the original active-learning method audited separately from new asynchronous variants.
+
+Suggested deliverables:
+
+1. Audit the original EFNN-Act source and paper, map the query and update responsibilities, and pin a reproducible version of the upstream learner.
+2. Design a protocol-facing adapter or separate query proposal interface that never accesses an oracle until a request is actually issued. Preserve the native synchronous path and distinguish it from new delayed behavior. Explicitly document any geometry update on unqueried observations; the generic PanelSession presently skips native learning on unresolved labels.
+3. Validate equivalence to the original synchronous behavior (predictions, selected IDs, requested labels, cloud/rule state, coefficients and RLS). Test rejected queries and warm-up, no target leakage, delayed answers, expiry, abstention and duplicate protection. Do not treat a delayed `learn_one` as automatically mathematically equivalent to the original `step` method.
+4. Use matched annotation and reference-audit budgets to compare native specificity selection, random fixed quotas and alternative acquisition policies. Report actual label counts and accuracy/interpretability separately. Investigate noise and changing expert competence without assuming improvement.
+5. Build an optional IEFS plugin or use the existing one when applicable; test explanation fidelity and snapshot stability. Include executable examples, figures and reproducible tests.
+
+This is a suggested research scope for a student, not a claim that the integration or any new learning algorithm has already been implemented. Keep the contribution distinct from this generalized transport, aggregation and audit layer.

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77.0.3", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "human-guided-evolving-fuzzy-systems"
+version = "0.1.0a3"
+description = "Research prototype for human feedback and knowledge preservation in evolving fuzzy systems"
+readme = "PYPI_README.md"
+license = "GPL-3.0-only"
+license-files = ["LICENSE", "LICENSE_SCOPE.md", "THIRD_PARTY_NOTICES.md", "DATA_ATTRIBUTION.md"]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+authors = [{name = "Paulo Vitor de Campos Souza"}]
+classifiers = ["Development Status :: 3 - Alpha", "Intended Audience :: Science/Research", "Programming Language :: Python :: 3"]
+[project.urls]
+Homepage = "https://github.com/pdecampossouza/HEFS"
+Repository = "https://github.com/pdecampossouza/HEFS"
+Documentation = "https://pdecampossouza.github.io/HEFS/"
+Issues = "https://github.com/pdecampossouza/HEFS/issues"
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.7"]
+playground = ["matplotlib>=3.7", "streamlit>=1.35"]
+validation = ["matplotlib>=3.7", "scikit-learn>=1.2,<2"]
+realdata = ["matplotlib>=3.7", "scikit-learn>=1.2,<2"]
+iefs = ["interpretable-evolving-fuzzy-systems==0.3.0a2"]
+[project.scripts]
+hefs-benchmark = "hefs.benchmark:main"
+hefs-panel-benchmark = "hefs.panel_benchmark:main"
+hefs-real-benchmark = "hefs.real_benchmark:main"
+[project.entry-points."iefs.adapters"]
+hefs-gen = "hefs.iefs_adapter:gen_plugin"
+hefs-u = "hefs.iefs_adapter:u_plugin"
+hefs-exp = "hefs.iefs_adapter:exp_plugin"
+[tool.setuptools.packages.find]
+where = ["src"]

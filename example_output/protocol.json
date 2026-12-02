@@ -1,0 +1,18 @@
+{
+  "hefs": "0.1.0a1",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "n": 400,
+  "warmup": 100,
+  "seeds": [
+    42,
+    0,
+    1
+  ],
+  "budget_fraction": 0.4,
+  "margin_threshold": 0.25,
+  "scope": "synthetic descriptive; no cross-scenario ranking",
+  "expert_prior": "known synthetic generator, not fitted to test labels"
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-labelledby="t d">
+<title id="t">HEFS feedback lifecycle</title><desc id="d">Predict, request, collect, aggregate, admit, update or preserve. Independent audits inform future decisions only.</desc>
+<defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#698481"/></marker></defs>
+<rect width="800" height="430" rx="20" fill="#f3f8f6"/>
+<g font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#163b3e">
+<g stroke="#a8c4bd" fill="white" stroke-width="1.5"><rect x="28" y="30" width="224" height="75" rx="12"/><rect x="288" y="30" width="224" height="75" rx="12"/><rect x="548" y="30" width="224" height="75" rx="12"/><rect x="548" y="158" width="224" height="76" rx="12"/><rect x="288" y="158" width="224" height="76" rx="12"/></g>
+<g font-weight="bold"><text x="140" y="59">01  Predict</text><text x="400" y="59">02  Request</text><text x="660" y="59">03  Collect</text><text x="660" y="187">04  Aggregate</text><text x="400" y="187">05  Admit?</text></g>
+<g font-size="13" fill="#486464"><text x="140" y="82">Immutable pre-feedback result</text><text x="400" y="82">Spend annotation slots</text><text x="660" y="82">Match IDs and deadlines</text><text x="660" y="210">Resolve votes or abstain</text><text x="400" y="210">Use prior audit evidence</text></g>
+<rect x="28" y="158" width="224" height="76" rx="12" fill="#1e625e"/><text x="140" y="188" font-weight="bold" fill="white">06  Learn once</text><text x="140" y="211" font-size="13" fill="#d8f4ec">Or preserve native state</text>
+<g stroke="#698481" fill="none" stroke-width="2" marker-end="url(#a)"><path d="M252 68H288"/><path d="M512 68H548"/><path d="M660 105V158"/><path d="M548 196H512"/><path d="M288 196H252"/><path d="M140 158V105"/></g>
+<rect x="28" y="292" width="744" height="106" rx="12" fill="#fff5e3" stroke="#d7b87d"/><text x="400" y="322" font-weight="bold" fill="#74521a">Independent reference audit</text><text x="400" y="346" font-size="13" fill="#74521a">Released only after closure; informs future reliability and admission.</text><text x="400" y="370" font-size="13" fill="#74521a">No retroactive prediction changes. No reference label sent to the learner.</text>
+<path d="M400 292V238" fill="none" stroke="#a88648" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#a)"/>
+</g></svg>

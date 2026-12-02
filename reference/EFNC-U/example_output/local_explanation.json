@@ -1,0 +1,153 @@
+{
+  "t": 699,
+  "x": [
+    0.5380590843745076,
+    0.16843319834284354,
+    0.8997292823686471
+  ],
+  "prediction": 0,
+  "score": -0.2136407370428454,
+  "bias": -0.004493094945878545,
+  "rules": [
+    {
+      "id": "R0001",
+      "source": "data",
+      "activation": 0.06693880913565561,
+      "coefficient": 0.925902192445127,
+      "contribution": 0.061978790138369426
+    },
+    {
+      "id": "R0002",
+      "source": "data",
+      "activation": 0.3278538869077331,
+      "coefficient": 0.24098591614163073,
+      "contribution": 0.07900816929705465
+    },
+    {
+      "id": "R0003",
+      "source": "data",
+      "activation": 0.0,
+      "coefficient": -1.6956041205017358,
+      "contribution": -0.0
+    },
+    {
+      "id": "R0004",
+      "source": "data",
+      "activation": 0.21761550357199577,
+      "coefficient": -0.6314004677510465,
+      "contribution": -0.13740253074523767
+    },
+    {
+      "id": "R0013",
+      "source": "data",
+      "activation": 6.293058929619377e-06,
+      "coefficient": -0.6355536234391165,
+      "contribution": -3.999576405235483e-06
+    },
+    {
+      "id": "R0022",
+      "source": "data",
+      "activation": 0.004530194488441719,
+      "coefficient": 0.46392386273275643,
+      "contribution": 0.0021016653260085257
+    },
+    {
+      "id": "R0026",
+      "source": "data",
+      "activation": 0.07375128725356128,
+      "coefficient": -0.9256846194403962,
+      "contribution": -0.06827043227455222
+    },
+    {
+      "id": "R0031",
+      "source": "data",
+      "activation": 3.027238180008558e-08,
+      "coefficient": -0.5836707205545155,
+      "contribution": -1.766910289815735e-08
+    },
+    {
+      "id": "R0038",
+      "source": "data",
+      "activation": 0.09138445482044832,
+      "coefficient": -1.2467506625855462,
+      "contribution": -0.11393362959741286
+    },
+    {
+      "id": "R0044",
+      "source": "data",
+      "activation": 0.0001751248785236692,
+      "coefficient": 1.0354055778489242,
+      "contribution": 0.00018132527604352235
+    },
+    {
+      "id": "R0065",
+      "source": "data",
+      "activation": 0.3957154983808897,
+      "coefficient": 1.1108389898150919,
+      "contribution": 0.43957620447560314
+    },
+    {
+      "id": "R0100",
+      "source": "data",
+      "activation": 0.03874949613146106,
+      "coefficient": -0.36796952493575635,
+      "contribution": -0.014258633682993654
+    },
+    {
+      "id": "R0103",
+      "source": "data",
+      "activation": 8.979366229970837e-05,
+      "coefficient": -0.9280931946728503,
+      "contribution": -8.333688690511142e-05
+    },
+    {
+      "id": "R0112",
+      "source": "data",
+      "activation": 0.3937914313900075,
+      "coefficient": 0.0718200612642506,
+      "contribution": 0.028282124727767276
+    },
+    {
+      "id": "R0124",
+      "source": "data",
+      "activation": 0.009466329286442088,
+      "coefficient": 0.39186993083088983,
+      "contribution": 0.0037095698027004875
+    },
+    {
+      "id": "R0135",
+      "source": "data",
+      "activation": 3.206450563052066e-05,
+      "coefficient": 0.11488381569464151,
+      "contribution": 3.6836927551965303e-06
+    },
+    {
+      "id": "R0141",
+      "source": "data",
+      "activation": 0.18724129197799852,
+      "coefficient": -0.4862496475905155,
+      "contribution": -0.09104601223869459
+    },
+    {
+      "id": "R0180",
+      "source": "data",
+      "activation": 4.124957261408824e-05,
+      "coefficient": 0.5145282721027428,
+      "contribution": 2.1224071322103438e-05
+    },
+    {
+      "id": "R0185",
+      "source": "data",
+      "activation": 0.3885078876010633,
+      "coefficient": -1.1720134402719455,
+      "contribution": -0.4553364659201085
+    },
+    {
+      "id": "R0278",
+      "source": "data",
+      "activation": 0.2583330001968509,
+      "coefficient": 0.21803122188764865,
+      "contribution": 0.05632465968682158
+    }
+  ]
+}

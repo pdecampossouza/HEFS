@@ -1,0 +1,17 @@
+{
+  "model": "EFNC-U",
+  "warmup_labels": 100,
+  "online_predictions": 300,
+  "online_requests": 15,
+  "answered": 15,
+  "abstained": 0,
+  "skipped": 285,
+  "expert_insertions": 0,
+  "supplied_cost_seconds": null,
+  "cost_records": 0,
+  "data_rules": 16,
+  "prior_rules": 0,
+  "model_revision": 16,
+  "pending": false,
+  "failed": false
+}

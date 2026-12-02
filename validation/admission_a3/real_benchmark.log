@@ -1,0 +1,106 @@
+PASS digits_3_8      reliable          seed=42 always       BA=0.9489 updates=64/64 wrong=1
+PASS digits_3_8      reliable          seed=42 never        BA=0.9629 updates=0/64 wrong=0
+PASS digits_3_8      reliable          seed=42 uncertainty  BA=0.9257 updates=51/64 wrong=0
+PASS digits_3_8      reliable          seed=42 audited      BA=0.9304 updates=54/64 wrong=1
+PASS digits_3_8      reliable          seed=42 conditional  BA=0.8980 updates=47/64 wrong=0
+PASS digits_3_8      competence_shift  seed=42 always       BA=0.9164 updates=63/63 wrong=9
+PASS digits_3_8      competence_shift  seed=42 never        BA=0.9629 updates=0/63 wrong=0
+PASS digits_3_8      competence_shift  seed=42 uncertainty  BA=0.8329 updates=32/63 wrong=2
+PASS digits_3_8      competence_shift  seed=42 audited      BA=0.9397 updates=54/63 wrong=9
+PASS digits_3_8      competence_shift  seed=42 conditional  BA=0.9397 updates=43/63 wrong=0
+PASS digits_3_8      reliable          seed= 0 always       BA=0.8883 updates=63/63 wrong=2
+PASS digits_3_8      reliable          seed= 0 never        BA=0.9446 updates=0/63 wrong=0
+PASS digits_3_8      reliable          seed= 0 uncertainty  BA=0.9119 updates=53/63 wrong=0
+PASS digits_3_8      reliable          seed= 0 audited      BA=0.8751 updates=54/63 wrong=2
+PASS digits_3_8      reliable          seed= 0 conditional  BA=0.9446 updates=43/63 wrong=0
+PASS digits_3_8      competence_shift  seed= 0 always       BA=0.7355 updates=64/64 wrong=16
+PASS digits_3_8      competence_shift  seed= 0 never        BA=0.9446 updates=0/64 wrong=0
+PASS digits_3_8      competence_shift  seed= 0 uncertainty  BA=0.8621 updates=26/64 wrong=3
+PASS digits_3_8      competence_shift  seed= 0 audited      BA=0.8102 updates=54/64 wrong=15
+PASS digits_3_8      competence_shift  seed= 0 conditional  BA=0.9491 updates=35/64 wrong=1
+PASS digits_3_8      reliable          seed= 1 always       BA=0.8315 updates=63/63 wrong=1
+PASS digits_3_8      reliable          seed= 1 never        BA=0.9297 updates=0/63 wrong=0
+PASS digits_3_8      reliable          seed= 1 uncertainty  BA=0.8228 updates=55/63 wrong=1
+PASS digits_3_8      reliable          seed= 1 audited      BA=0.9111 updates=52/63 wrong=0
+PASS digits_3_8      reliable          seed= 1 conditional  BA=0.9255 updates=46/63 wrong=0
+PASS digits_3_8      competence_shift  seed= 1 always       BA=0.7552 updates=64/64 wrong=13
+PASS digits_3_8      competence_shift  seed= 1 never        BA=0.9297 updates=0/64 wrong=0
+PASS digits_3_8      competence_shift  seed= 1 uncertainty  BA=0.6906 updates=34/64 wrong=7
+PASS digits_3_8      competence_shift  seed= 1 audited      BA=0.8189 updates=52/64 wrong=11
+PASS digits_3_8      competence_shift  seed= 1 conditional  BA=0.9255 updates=38/64 wrong=0
+PASS wisconsin       reliable          seed=42 always       BA=0.6958 updates=100/100 wrong=2
+PASS wisconsin       reliable          seed=42 never        BA=0.8918 updates=0/100 wrong=0
+PASS wisconsin       reliable          seed=42 uncertainty  BA=0.7504 updates=87/100 wrong=0
+PASS wisconsin       reliable          seed=42 audited      BA=0.8200 updates=87/100 wrong=2
+PASS wisconsin       reliable          seed=42 conditional  BA=0.8741 updates=72/100 wrong=0
+PASS wisconsin       competence_shift  seed=42 always       BA=0.7376 updates=101/101 wrong=15
+PASS wisconsin       competence_shift  seed=42 never        BA=0.8918 updates=0/101 wrong=0
+PASS wisconsin       competence_shift  seed=42 uncertainty  BA=0.7584 updates=54/101 wrong=2
+PASS wisconsin       competence_shift  seed=42 audited      BA=0.7456 updates=89/101 wrong=15
+PASS wisconsin       competence_shift  seed=42 conditional  BA=0.7352 updates=69/101 wrong=11
+PASS wisconsin       reliable          seed= 0 always       BA=0.6123 updates=102/102 wrong=2
+PASS wisconsin       reliable          seed= 0 never        BA=0.8666 updates=0/102 wrong=0
+PASS wisconsin       reliable          seed= 0 uncertainty  BA=0.7815 updates=86/102 wrong=0
+PASS wisconsin       reliable          seed= 0 audited      BA=0.7013 updates=89/102 wrong=2
+PASS wisconsin       reliable          seed= 0 conditional  BA=0.8271 updates=71/102 wrong=0
+PASS wisconsin       competence_shift  seed= 0 always       BA=0.8103 updates=102/102 wrong=15
+PASS wisconsin       competence_shift  seed= 0 never        BA=0.8666 updates=0/102 wrong=0
+PASS wisconsin       competence_shift  seed= 0 uncertainty  BA=0.7123 updates=42/102 wrong=3
+PASS wisconsin       competence_shift  seed= 0 audited      BA=0.7759 updates=78/102 wrong=12
+PASS wisconsin       competence_shift  seed= 0 conditional  BA=0.7433 updates=58/102 wrong=7
+PASS wisconsin       reliable          seed= 1 always       BA=0.7457 updates=101/101 wrong=7
+PASS wisconsin       reliable          seed= 1 never        BA=0.8749 updates=0/101 wrong=0
+PASS wisconsin       reliable          seed= 1 uncertainty  BA=0.7764 updates=83/101 wrong=0
+PASS wisconsin       reliable          seed= 1 audited      BA=0.6530 updates=90/101 wrong=6
+PASS wisconsin       reliable          seed= 1 conditional  BA=0.8023 updates=63/101 wrong=2
+PASS wisconsin       competence_shift  seed= 1 always       BA=0.6925 updates=98/98 wrong=27
+PASS wisconsin       competence_shift  seed= 1 never        BA=0.8749 updates=0/98 wrong=0
+PASS wisconsin       competence_shift  seed= 1 uncertainty  BA=0.7318 updates=54/98 wrong=6
+PASS wisconsin       competence_shift  seed= 1 audited      BA=0.7508 updates=89/98 wrong=26
+PASS wisconsin       competence_shift  seed= 1 conditional  BA=0.7882 updates=51/98 wrong=7
+PASS lisbon_cp1000   reliable          seed=42 always       BA=0.6182 updates=199/199 wrong=8
+PASS lisbon_cp1000   reliable          seed=42 never        BA=0.5454 updates=0/199 wrong=0
+PASS lisbon_cp1000   reliable          seed=42 uncertainty  BA=0.5270 updates=158/199 wrong=2
+PASS lisbon_cp1000   reliable          seed=42 audited      BA=0.7710 updates=177/199 wrong=5
+PASS lisbon_cp1000   reliable          seed=42 conditional  BA=0.8309 updates=161/199 wrong=4
+PASS lisbon_cp1000   competence_shift  seed=42 always       BA=0.8176 updates=199/199 wrong=48
+PASS lisbon_cp1000   competence_shift  seed=42 never        BA=0.5454 updates=0/199 wrong=0
+PASS lisbon_cp1000   competence_shift  seed=42 uncertainty  BA=0.7516 updates=93/199 wrong=12
+PASS lisbon_cp1000   competence_shift  seed=42 audited      BA=0.8135 updates=105/199 wrong=20
+PASS lisbon_cp1000   competence_shift  seed=42 conditional  BA=0.5296 updates=94/199 wrong=16
+PASS lisbon_cp1000   reliable          seed= 0 always       BA=0.6304 updates=200/200 wrong=15
+PASS lisbon_cp1000   reliable          seed= 0 never        BA=0.5454 updates=0/200 wrong=0
+PASS lisbon_cp1000   reliable          seed= 0 uncertainty  BA=0.8056 updates=155/200 wrong=0
+PASS lisbon_cp1000   reliable          seed= 0 audited      BA=0.7901 updates=180/200 wrong=13
+PASS lisbon_cp1000   reliable          seed= 0 conditional  BA=0.7556 updates=139/200 wrong=5
+PASS lisbon_cp1000   competence_shift  seed= 0 always       BA=0.7351 updates=197/197 wrong=50
+PASS lisbon_cp1000   competence_shift  seed= 0 never        BA=0.5454 updates=0/197 wrong=0
+PASS lisbon_cp1000   competence_shift  seed= 0 uncertainty  BA=0.6538 updates=97/197 wrong=12
+PASS lisbon_cp1000   competence_shift  seed= 0 audited      BA=0.6992 updates=95/197 wrong=18
+PASS lisbon_cp1000   competence_shift  seed= 0 conditional  BA=0.7064 updates=92/197 wrong=18
+PASS lisbon_cp1000   reliable          seed= 1 always       BA=0.7079 updates=200/200 wrong=7
+PASS lisbon_cp1000   reliable          seed= 1 never        BA=0.5454 updates=0/200 wrong=0
+PASS lisbon_cp1000   reliable          seed= 1 uncertainty  BA=0.7596 updates=171/200 wrong=1
+PASS lisbon_cp1000   reliable          seed= 1 audited      BA=0.7535 updates=187/200 wrong=6
+PASS lisbon_cp1000   reliable          seed= 1 conditional  BA=0.6971 updates=161/200 wrong=4
+PASS lisbon_cp1000   competence_shift  seed= 1 always       BA=0.8447 updates=198/198 wrong=44
+PASS lisbon_cp1000   competence_shift  seed= 1 never        BA=0.5454 updates=0/198 wrong=0
+PASS lisbon_cp1000   competence_shift  seed= 1 uncertainty  BA=0.8439 updates=84/198 wrong=11
+PASS lisbon_cp1000   competence_shift  seed= 1 audited      BA=0.9087 updates=150/198 wrong=35
+PASS lisbon_cp1000   competence_shift  seed= 1 conditional  BA=0.7339 updates=102/198 wrong=12
+{
+  "status": "PASS",
+  "runs": 90,
+  "paired_groups": 18,
+  "policies_per_group": 5,
+  "online_predictions": 36720,
+  "requests": 32940,
+  "reference_audits": 5490,
+  "resolved_proposals": 10890,
+  "native_updates": 6714,
+  "rejected_proposals": 4176,
+  "wrong_updates": 629,
+  "max_native_explanation_error": 3.3306690738754696e-15,
+  "iefs_fidelity_comparisons": 4320,
+  "iefs_fidelity_max_error": 3.552713678800501e-15
+}

@@ -1,0 +1,38 @@
+PASS immediate         seed=42 frozen               BA=0.9149 requests=0 updates=0 audits=0
+PASS immediate         seed=42 single_A             BA=0.8849 requests=48 updates=45 audits=0
+PASS immediate         seed=42 single_B             BA=0.6168 requests=48 updates=46 audits=0
+PASS immediate         seed=42 majority             BA=0.9182 requests=48 updates=15 audits=4
+PASS immediate         seed=42 confidence           BA=0.8148 requests=48 updates=16 audits=4
+PASS immediate         seed=42 reliability          BA=0.9010 requests=48 updates=15 audits=4
+PASS immediate         seed=42 recent_reliability   BA=0.9010 requests=48 updates=15 audits=4
+PASS immediate         seed=42 hybrid               BA=0.8137 requests=48 updates=16 audits=4
+PASS delayed           seed=42 frozen               BA=0.9149 requests=0 updates=0 audits=0
+PASS delayed           seed=42 single_A             BA=0.8849 requests=48 updates=45 audits=0
+PASS delayed           seed=42 single_B             BA=0.6730 requests=48 updates=46 audits=0
+PASS delayed           seed=42 majority             BA=0.8148 requests=48 updates=15 audits=4
+PASS delayed           seed=42 confidence           BA=0.8137 requests=48 updates=16 audits=4
+PASS delayed           seed=42 reliability          BA=0.8309 requests=48 updates=15 audits=4
+PASS delayed           seed=42 recent_reliability   BA=0.8309 requests=48 updates=15 audits=4
+PASS delayed           seed=42 hybrid               BA=0.7964 requests=48 updates=16 audits=4
+PASS competence_shift  seed=42 frozen               BA=0.9149 requests=0 updates=0 audits=0
+PASS competence_shift  seed=42 single_A             BA=0.8687 requests=48 updates=45 audits=0
+PASS competence_shift  seed=42 single_B             BA=0.6730 requests=48 updates=46 audits=0
+PASS competence_shift  seed=42 majority             BA=0.8148 requests=48 updates=14 audits=4
+PASS competence_shift  seed=42 confidence           BA=0.8137 requests=48 updates=16 audits=4
+PASS competence_shift  seed=42 reliability          BA=0.8309 requests=48 updates=15 audits=4
+PASS competence_shift  seed=42 recent_reliability   BA=0.8309 requests=48 updates=15 audits=4
+PASS competence_shift  seed=42 hybrid               BA=0.7964 requests=48 updates=16 audits=4
+{
+  "status": "PASS",
+  "runs": 24,
+  "online_predictions": 1440,
+  "requests": 1008,
+  "model_updates": 503,
+  "reference_audits": 60,
+  "timeouts": 50,
+  "paired_trace_groups": 3,
+  "paired_strategies_per_group": 5,
+  "native_explanation_max_error": 1.3322676295501878e-15,
+  "iefs_fidelity_comparisons": 1440,
+  "iefs_fidelity_max_error": 2.6645352591003757e-15
+}

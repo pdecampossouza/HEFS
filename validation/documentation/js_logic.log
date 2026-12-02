@@ -1,0 +1,1 @@
+PASS: search index and six queries, empty/no-match states, menu state and copy handler in a mocked DOM. Not a real browser test.

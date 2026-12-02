@@ -1,0 +1,2 @@
+Prequential accuracy: 0.4666666666666667
+{'model': 'EFNC-U', 'warmup_labels': 40, 'online_predictions': 60, 'online_requests': 20, 'answered': 20, 'abstained': 0, 'skipped': 40, 'expert_insertions': 0, 'supplied_cost_seconds': None, 'cost_records': 0, 'data_rules': 12, 'prior_rules': 0, 'model_revision': 21, 'pending': False, 'failed': False}

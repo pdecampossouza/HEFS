@@ -1,0 +1,108 @@
+{
+  "observation_id": 10,
+  "x": [
+    0.2331761358701773,
+    0.23251951625099718,
+    0.758717487168352
+  ],
+  "truth": 0,
+  "observed": null,
+  "pre_update": {
+    "prediction": 0,
+    "score": -0.6881762603114294,
+    "bias": 1.3860227105627003,
+    "rules": [
+      {
+        "id": "R0001",
+        "source": "data",
+        "activation": 0.005298424844131853,
+        "coefficient": 1.7950367432706922,
+        "contribution": 0.009510867276674967
+      },
+      {
+        "id": "R0002",
+        "source": "data",
+        "activation": 0.9564074500783353,
+        "coefficient": -0.9690265665991635,
+        "contribution": -0.9267842276192702
+      },
+      {
+        "id": "R0003",
+        "source": "data",
+        "activation": 0.07771089812437568,
+        "coefficient": -2.196174341714378,
+        "contribution": -0.17066668053233386
+      },
+      {
+        "id": "R0004",
+        "source": "data",
+        "activation": 0.9864745407713338,
+        "coefficient": -0.3690383062718601,
+        "contribution": -0.364046893706564
+      },
+      {
+        "id": "R0005",
+        "source": "data",
+        "activation": 0.3698760497223641,
+        "coefficient": -0.9215870919579081,
+        "contribution": -0.34087299304851215
+      },
+      {
+        "id": "R0006",
+        "source": "data",
+        "activation": 0.5786076349344647,
+        "coefficient": -0.48623458498951555,
+        "contribution": -0.28133904324412456
+      }
+    ]
+  },
+  "post_update": {
+    "prediction": 0,
+    "score": -0.6881762603114294,
+    "bias": 1.3860227105627003,
+    "rules": [
+      {
+        "id": "R0001",
+        "source": "data",
+        "activation": 0.005298424844131853,
+        "coefficient": 1.7950367432706922,
+        "contribution": 0.009510867276674967
+      },
+      {
+        "id": "R0002",
+        "source": "data",
+        "activation": 0.9564074500783353,
+        "coefficient": -0.9690265665991635,
+        "contribution": -0.9267842276192702
+      },
+      {
+        "id": "R0003",
+        "source": "data",
+        "activation": 0.07771089812437568,
+        "coefficient": -2.196174341714378,
+        "contribution": -0.17066668053233386
+      },
+      {
+        "id": "R0004",
+        "source": "data",
+        "activation": 0.9864745407713338,
+        "coefficient": -0.3690383062718601,
+        "contribution": -0.364046893706564
+      },
+      {
+        "id": "R0005",
+        "source": "data",
+        "activation": 0.3698760497223641,
+        "coefficient": -0.9215870919579081,
+        "contribution": -0.34087299304851215
+      },
+      {
+        "id": "R0006",
+        "source": "data",
+        "activation": 0.5786076349344647,
+        "coefficient": -0.48623458498951555,
+        "contribution": -0.28133904324412456
+      }
+    ]
+  }
+}

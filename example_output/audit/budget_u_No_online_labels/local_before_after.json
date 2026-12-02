@@ -1,0 +1,94 @@
+{
+  "observation_id": 10,
+  "x": [
+    0.2331761358701773,
+    0.23251951625099718,
+    0.758717487168352
+  ],
+  "truth": 0,
+  "observed": null,
+  "pre_update": {
+    "prediction": 0,
+    "score": -1.0633663573500365,
+    "bias": 1.0063302995094878,
+    "rules": [
+      {
+        "id": "R0001",
+        "source": "data",
+        "activation": 0.0060535844170373655,
+        "coefficient": 1.2148569290136613,
+        "contribution": 0.007354238974406969
+      },
+      {
+        "id": "R0002",
+        "source": "data",
+        "activation": 0.9504020049785379,
+        "coefficient": -0.2673452479184376,
+        "contribution": -0.25408545964316737
+      },
+      {
+        "id": "R0003",
+        "source": "data",
+        "activation": 0.07795199379411512,
+        "coefficient": -1.2221587747112737,
+        "contribution": -0.09526971322171654
+      },
+      {
+        "id": "R0004",
+        "source": "data",
+        "activation": 0.9854875051876505,
+        "coefficient": -1.3600431870350191,
+        "contribution": -1.3403055673386022
+      },
+      {
+        "id": "R0005",
+        "source": "data",
+        "activation": 0.41655304643332974,
+        "coefficient": -0.9299899711391211,
+        "contribution": -0.38739015563044527
+      }
+    ]
+  },
+  "post_update": {
+    "prediction": 0,
+    "score": -1.0633663573500365,
+    "bias": 1.0063302995094878,
+    "rules": [
+      {
+        "id": "R0001",
+        "source": "data",
+        "activation": 0.0060535844170373655,
+        "coefficient": 1.2148569290136613,
+        "contribution": 0.007354238974406969
+      },
+      {
+        "id": "R0002",
+        "source": "data",
+        "activation": 0.9504020049785379,
+        "coefficient": -0.2673452479184376,
+        "contribution": -0.25408545964316737
+      },
+      {
+        "id": "R0003",
+        "source": "data",
+        "activation": 0.07795199379411512,
+        "coefficient": -1.2221587747112737,
+        "contribution": -0.09526971322171654
+      },
+      {
+        "id": "R0004",
+        "source": "data",
+        "activation": 0.9854875051876505,
+        "coefficient": -1.3600431870350191,
+        "contribution": -1.3403055673386022
+      },
+      {
+        "id": "R0005",
+        "source": "data",
+        "activation": 0.41655304643332974,
+        "coefficient": -0.9299899711391211,
+        "contribution": -0.38739015563044527
+      }
+    ]
+  }
+}

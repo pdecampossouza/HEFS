@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "runs": 120,
+  "online_predictions": 36000,
+  "requests": 25200,
+  "model_updates": 12617,
+  "reference_audits": 1800,
+  "timeouts": 1480,
+  "paired_trace_groups": 15,
+  "paired_strategies_per_group": 5,
+  "native_explanation_max_error": 5.10702591327572e-15,
+  "iefs_fidelity_comparisons": 21600,
+  "iefs_fidelity_max_error": 6.8833827526759706e-15
+}

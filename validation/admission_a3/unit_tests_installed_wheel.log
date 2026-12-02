@@ -1,0 +1,75 @@
+test_all_native_models_preserve_priors_on_rejection (test_admission.AdmissionTests.test_all_native_models_preserve_priors_on_rejection) ... ok
+test_conditional_does_not_transfer_agreement_evidence (test_admission.AdmissionTests.test_conditional_does_not_transfer_agreement_evidence) ... ok
+test_delayed_completion_uses_prior_available_audit (test_admission.AdmissionTests.test_delayed_completion_uses_prior_available_audit) ... ok
+test_export_contains_policy_and_reference (test_admission.AdmissionTests.test_export_contains_policy_and_reference) ... ok
+test_independent_audit_of_rejected_proposal_and_no_retroactive_update (test_admission.AdmissionTests.test_independent_audit_of_rejected_proposal_and_no_retroactive_update) ... ok
+test_original_default_and_never (test_admission.AdmissionTests.test_original_default_and_never) ... ok
+test_reference_release_order_and_bounded_history (test_admission.AdmissionTests.test_reference_release_order_and_bounded_history) ... ok
+test_ties_abstentions_never_supply_admission_evidence (test_admission.AdmissionTests.test_ties_abstentions_never_supply_admission_evidence) ... ok
+test_uncertainty_rejects_without_native_mutation (test_admission.AdmissionTests.test_uncertainty_rejects_without_native_mutation) ... ok
+test_validate (test_admission.AdmissionTests.test_validate) ... ok
+test_wilson_form_monotonicity (test_admission.AdmissionTests.test_wilson_form_monotonicity) ... ok
+test_exact_native_operators_and_immutable_snapshots (test_iefs_adapter.IEFSAdapterTests.test_exact_native_operators_and_immutable_snapshots) ... ok
+test_unfitted_refused (test_iefs_adapter.IEFSAdapterTests.test_unfitted_refused) ... ok
+test_exp_operators (test_original_models.ModelTests.test_exp_operators) ... ok
+test_expert_immutable_and_dont_care (test_original_models.ModelTests.test_expert_immutable_and_dont_care) ... ok
+test_generalist_rank_and_frozen (test_original_models.ModelTests.test_generalist_rank_and_frozen) ... ok
+test_stream_and_contributions (test_original_models.ModelTests.test_stream_and_contributions) ... ok
+test_uncertainty_reallocation_and_reject (test_original_models.ModelTests.test_uncertainty_reallocation_and_reject) ... ok
+test_resize_identity (test_original_models.SharedTests.test_resize_identity) ... ok
+test_rls_frozen (test_original_models.SharedTests.test_rls_frozen) ... ok
+test_rls_uncertainty_scaling (test_original_models.SharedTests.test_rls_uncertainty_scaling) ... ok
+test_specificity (test_original_models.SharedTests.test_specificity) ... ok
+test_weighted_statistics (test_original_models.SharedTests.test_weighted_statistics) ... ok
+test_zero_impact_neutral (test_original_models.SharedTests.test_zero_impact_neutral) ... ok
+test_budget_charged_at_issue_atomically (test_panel.PanelTests.test_budget_charged_at_issue_atomically) ... ok
+test_clock_and_pending_limit (test_panel.PanelTests.test_clock_and_pending_limit) ... ok
+test_conflict_tie_never_trains (test_panel.PanelTests.test_conflict_tie_never_trains) ... ok
+test_deadline_is_inclusive_and_late_dropped (test_panel.PanelTests.test_deadline_is_inclusive_and_late_dropped) ... ok
+test_expiration_order_on_clock_jump (test_panel.PanelTests.test_expiration_order_on_clock_jump) ... ok
+test_fail_closed_after_native_failure (test_panel.PanelTests.test_fail_closed_after_native_failure) ... ok
+test_gold_reference_only_after_close_and_separate_budget (test_panel.PanelTests.test_gold_reference_only_after_close_and_separate_budget) ... ok
+test_identity_validation_and_duplicates (test_panel.PanelTests.test_identity_validation_and_duplicates) ... ok
+test_invalid_profiles_and_settings (test_panel.PanelTests.test_invalid_profiles_and_settings) ... ok
+test_legacy_equivalence_one_expert_immediate (test_panel.PanelTests.test_legacy_equivalence_one_expert_immediate) ... ok
+test_no_label_access_for_unqueried (test_panel.PanelTests.test_no_label_access_for_unqueried) ... ok
+test_no_truth_or_inputs_and_no_overwrite (test_panel.PanelTests.test_no_truth_or_inputs_and_no_overwrite) ... ok
+test_out_of_order_updates_correct_input (test_panel.PanelTests.test_out_of_order_updates_correct_input) ... ok
+test_preupdate_explanation_and_export_pending (test_panel.PanelTests.test_preupdate_explanation_and_export_pending) ... ok
+test_profile_reproducibility_and_shift (test_panel.PanelTests.test_profile_reproducibility_and_shift) ... ok
+test_protected_rules_all_native_models_with_late_feedback (test_panel.PanelTests.test_protected_rules_all_native_models_with_late_feedback) ... ok
+test_recent_reliability_window (test_panel.PanelTests.test_recent_reliability_window) ... ok
+test_reliability_and_hybrid (test_panel.PanelTests.test_reliability_and_hybrid) ... ok
+test_reliability_frozen_at_request (test_panel.PanelTests.test_reliability_frozen_at_request) ... ok
+test_request_validation_and_rejections (test_panel.PanelTests.test_request_validation_and_rejections) ... ok
+test_rule_insert_during_wait_does_not_change_old_prediction (test_panel.PanelTests.test_rule_insert_during_wait_does_not_change_old_prediction) ... ok
+test_tie_no_evidence_and_unanimous_uncertainty (test_panel.PanelTests.test_tie_no_evidence_and_unanimous_uncertainty) ... ok
+test_vote_majority_and_confidence_differ (test_panel.PanelTests.test_vote_majority_and_confidence_differ) ... ok
+test_lags_precede_missing_row_removal_and_threshold_uses_bootstrap_only (test_real_benchmark.LisbonContractTests.test_lags_precede_missing_row_removal_and_threshold_uses_bootstrap_only) ... /tmp/hefs_a3_final_installed/hefs/real_benchmark.py:42: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpvquzysg_/toy_grid.csv' mode='r' encoding='utf-8-sig'>
+  path=Path(lisbon_csv); raw=list(csv.DictReader(path.open(encoding='utf-8-sig',newline='')))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_digits_reproducibility_and_bootstrap_scaling (test_real_benchmark.RealDataTests.test_digits_reproducibility_and_bootstrap_scaling) ... ok
+test_matched_evidence_and_native_control (test_real_benchmark.RealDataTests.test_matched_evidence_and_native_control) ... ok
+test_wisconsin_labels_and_fixed_columns (test_real_benchmark.RealDataTests.test_wisconsin_labels_and_fixed_columns) ... ok
+test_budget (test_session.FeedbackTests.test_budget) ... ok
+test_duplicate_and_stale_feedback (test_session.FeedbackTests.test_duplicate_and_stale_feedback) ... ok
+test_expert_noise_reproducibility (test_session.FeedbackTests.test_expert_noise_reproducibility) ... ok
+test_expert_rule_validation (test_session.FeedbackTests.test_expert_rule_validation) ... ok
+test_expert_uses_only_selected_observations (test_session.FeedbackTests.test_expert_uses_only_selected_observations) ... ok
+test_export_and_no_overwrite (test_session.FeedbackTests.test_export_and_no_overwrite) ... ok
+test_invalid_warmup_and_input (test_session.FeedbackTests.test_invalid_warmup_and_input) ... ok
+test_margin_and_random_budget (test_session.FeedbackTests.test_margin_and_random_budget) ... ok
+test_native_failure_is_not_retried (test_session.FeedbackTests.test_native_failure_is_not_retried) ... ok
+test_no_truth_or_inputs_by_default (test_session.FeedbackTests.test_no_truth_or_inputs_by_default) ... ok
+test_online_rule_insertion (test_session.FeedbackTests.test_online_rule_insertion) ... ok
+test_prediction_before_update (test_session.FeedbackTests.test_prediction_before_update) ... ok
+test_protected_priors (test_session.FeedbackTests.test_protected_priors) ... ok
+test_skip_and_abstention (test_session.FeedbackTests.test_skip_and_abstention) ... ok
+test_unsupported_feedback (test_session.FeedbackTests.test_unsupported_feedback) ... ok
+test_validate_feedback (test_session.FeedbackTests.test_validate_feedback) ... ok
+
+----------------------------------------------------------------------
+Ran 67 tests in 5.645s
+
+OK

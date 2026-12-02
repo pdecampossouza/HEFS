@@ -1,0 +1,80 @@
+[
+  {
+    "id": "R0001",
+    "source": "data",
+    "parent": "",
+    "center": [
+      0.7178443437443728,
+      0.7346244555243178,
+      0.5700343913488423
+    ],
+    "sigma": [
+      0.08049913624742831,
+      0.08216177886792035,
+      0.24482856910486492
+    ],
+    "weights": [
+      0.8023104084747831,
+      1.0,
+      0.38995896045933465
+    ],
+    "mode": "AND",
+    "support": 85,
+    "cloud_impurity": null,
+    "average_uncertainty": null,
+    "specificity": 0.6801451981396395,
+    "coefficient": 1.2721292587109705
+  },
+  {
+    "id": "R0003",
+    "source": "data",
+    "parent": "",
+    "center": [
+      0.3174028456231055,
+      0.2704444442482843,
+      0.24434284991030575
+    ],
+    "sigma": [
+      0.09421214699024033,
+      0.08911720783599177,
+      0.2756707075798043
+    ],
+    "weights": [
+      0.8023104084747831,
+      1.0,
+      0.38995896045933465
+    ],
+    "mode": "AND",
+    "support": 75,
+    "cloud_impurity": null,
+    "average_uncertainty": null,
+    "specificity": 0.6397124841252697,
+    "coefficient": -1.9116663289501068
+  },
+  {
+    "id": "E001",
+    "source": "expert",
+    "parent": "",
+    "center": [
+      0.8,
+      0.18,
+      0.5
+    ],
+    "sigma": [
+      0.13,
+      0.13,
+      0.3
+    ],
+    "weights": [
+      1.0,
+      1.0,
+      0.0
+    ],
+    "mode": "AND",
+    "support": 0,
+    "cloud_impurity": null,
+    "average_uncertainty": null,
+    "specificity": 0.5604335915942228,
+    "coefficient": 1.0
+  }
+]

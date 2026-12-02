@@ -1,0 +1,13 @@
+{
+  "previous_archive_files": 694,
+  "unchanged": 692,
+  "changed": [
+    ".gitignore",
+    "README.md"
+  ],
+  "missing": [],
+  "native_source_unchanged": true,
+  "wheel_sha256": {
+    "human_guided_evolving_fuzzy_systems-0.1.0a3-py3-none-any.whl": "648b5e4567e7879d907d1186287393da87d134d5967ae2ea013d67a64800208a"
+  }
+}

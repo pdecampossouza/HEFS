@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this educational implementation, please cite the original paper below."
+title: "EFNC-U — Educational Python Playground"
+version: 0.1.0
+authors:
+  - family-names: de Campos Souza
+    given-names: Paulo Vitor
+  - family-names: Lughofer
+    given-names: Edwin
+preferred-citation:
+  type: article
+  title: "Evolving fuzzy neural classifier that integrates uncertainty from human-expert feedback"
+  authors:
+    - family-names: de Campos Souza
+      given-names: Paulo Vitor
+    - family-names: Lughofer
+      given-names: Edwin
+  year: 2023
+  doi: "10.1007/s12530-022-09455-z"

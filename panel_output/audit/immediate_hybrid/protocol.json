@@ -1,0 +1,19 @@
+{
+  "experts": [
+    "A",
+    "B",
+    "C"
+  ],
+  "aggregator": {
+    "mode": "hybrid",
+    "missing_uncertainty": 0.25
+  },
+  "reliability_prior": [
+    1.0,
+    1.0
+  ],
+  "reliability_window": null,
+  "max_pending": 2,
+  "record_inputs": true,
+  "time": "logical steps; inclusive deadline; arrival-order learning"
+}

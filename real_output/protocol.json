@@ -1,0 +1,402 @@
+{
+  "hefs": "0.1.0a3",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "iefs": "0.3.0a2",
+  "seeds": [
+    42,
+    0,
+    1
+  ],
+  "datasets": [
+    "digits_3_8",
+    "wisconsin",
+    "lisbon_cp1000"
+  ],
+  "scenarios": [
+    "reliable",
+    "competence_shift"
+  ],
+  "admission": [
+    {
+      "mode": "always",
+      "max_uncertainty": 0.3,
+      "min_audits": 6,
+      "min_lower_score": 0.55,
+      "window": 24,
+      "z": 1.28
+    },
+    {
+      "mode": "never",
+      "max_uncertainty": 0.3,
+      "min_audits": 6,
+      "min_lower_score": 0.55,
+      "window": 24,
+      "z": 1.28
+    },
+    {
+      "mode": "uncertainty",
+      "max_uncertainty": 0.3,
+      "min_audits": 6,
+      "min_lower_score": 0.55,
+      "window": 24,
+      "z": 1.28
+    },
+    {
+      "mode": "audited",
+      "max_uncertainty": 0.3,
+      "min_audits": 6,
+      "min_lower_score": 0.55,
+      "window": 24,
+      "z": 1.28
+    },
+    {
+      "mode": "conditional",
+      "max_uncertainty": 0.3,
+      "min_audits": 6,
+      "min_lower_score": 0.55,
+      "window": 24,
+      "z": 1.28
+    }
+  ],
+  "model": "EFNC-U, default gamma/birth uncertainty, max_rules=12",
+  "query": "fixed random subset floor(0.9*horizon/3); 3 requests per selected observation",
+  "references": "fixed random half of selected observations; release at observation+5",
+  "deadline": 3,
+  "aggregation": "audited individual reliability, lifetime Beta(1,1)",
+  "scope": "real observations, synthetic experts, clean bootstrap; descriptive prequential experiment; no human study or clinical/operational claim",
+  "event_order": "expire then deliver then release audits then predict then issue queries then deliver immediate",
+  "profiles": {
+    "reliable": [
+      {
+        "annotator_id": "A",
+        "accuracy": 0.96,
+        "uncertainty_correct": 0.08,
+        "uncertainty_incorrect": 0.22,
+        "abstention_rate": 0.03,
+        "min_delay": 0,
+        "max_delay": 3,
+        "cost_seconds": 7.0,
+        "accuracy_schedule": []
+      },
+      {
+        "annotator_id": "B",
+        "accuracy": 0.9,
+        "uncertainty_correct": 0.12,
+        "uncertainty_incorrect": 0.3,
+        "abstention_rate": 0.03,
+        "min_delay": 0,
+        "max_delay": 2,
+        "cost_seconds": 5.0,
+        "accuracy_schedule": []
+      },
+      {
+        "annotator_id": "C",
+        "accuracy": 0.92,
+        "uncertainty_correct": 0.14,
+        "uncertainty_incorrect": 0.27,
+        "abstention_rate": 0.05,
+        "min_delay": 1,
+        "max_delay": 5,
+        "cost_seconds": 9.0,
+        "accuracy_schedule": []
+      }
+    ],
+    "competence_shift": [
+      {
+        "annotator_id": "A",
+        "accuracy": 0.92,
+        "uncertainty_correct": 0.32,
+        "uncertainty_incorrect": 0.4,
+        "abstention_rate": 0.05,
+        "min_delay": 0,
+        "max_delay": 3,
+        "cost_seconds": 7.0,
+        "accuracy_schedule": [
+          [
+            50,
+            0.55
+          ]
+        ]
+      },
+      {
+        "annotator_id": "B",
+        "accuracy": 0.62,
+        "uncertainty_correct": 0.01,
+        "uncertainty_incorrect": 0.02,
+        "abstention_rate": 0.03,
+        "min_delay": 0,
+        "max_delay": 2,
+        "cost_seconds": 5.0,
+        "accuracy_schedule": []
+      },
+      {
+        "annotator_id": "C",
+        "accuracy": 0.85,
+        "uncertainty_correct": 0.25,
+        "uncertainty_incorrect": 0.33,
+        "abstention_rate": 0.1,
+        "min_delay": 1,
+        "max_delay": 5,
+        "cost_seconds": 9.0,
+        "accuracy_schedule": [
+          [
+            50,
+            0.95
+          ]
+        ]
+      }
+    ]
+  },
+  "profile_note": "competence change at floor(horizon/2); illustrative schedules in profiles at horizon=100",
+  "actual_profiles_by_dataset": {
+    "digits_3_8": {
+      "reliable": [
+        {
+          "annotator_id": "A",
+          "accuracy": 0.96,
+          "uncertainty_correct": 0.08,
+          "uncertainty_incorrect": 0.22,
+          "abstention_rate": 0.03,
+          "min_delay": 0,
+          "max_delay": 3,
+          "cost_seconds": 7.0,
+          "accuracy_schedule": []
+        },
+        {
+          "annotator_id": "B",
+          "accuracy": 0.9,
+          "uncertainty_correct": 0.12,
+          "uncertainty_incorrect": 0.3,
+          "abstention_rate": 0.03,
+          "min_delay": 0,
+          "max_delay": 2,
+          "cost_seconds": 5.0,
+          "accuracy_schedule": []
+        },
+        {
+          "annotator_id": "C",
+          "accuracy": 0.92,
+          "uncertainty_correct": 0.14,
+          "uncertainty_incorrect": 0.27,
+          "abstention_rate": 0.05,
+          "min_delay": 1,
+          "max_delay": 5,
+          "cost_seconds": 9.0,
+          "accuracy_schedule": []
+        }
+      ],
+      "competence_shift": [
+        {
+          "annotator_id": "A",
+          "accuracy": 0.92,
+          "uncertainty_correct": 0.32,
+          "uncertainty_incorrect": 0.4,
+          "abstention_rate": 0.05,
+          "min_delay": 0,
+          "max_delay": 3,
+          "cost_seconds": 7.0,
+          "accuracy_schedule": [
+            [
+              107,
+              0.55
+            ]
+          ]
+        },
+        {
+          "annotator_id": "B",
+          "accuracy": 0.62,
+          "uncertainty_correct": 0.01,
+          "uncertainty_incorrect": 0.02,
+          "abstention_rate": 0.03,
+          "min_delay": 0,
+          "max_delay": 2,
+          "cost_seconds": 5.0,
+          "accuracy_schedule": []
+        },
+        {
+          "annotator_id": "C",
+          "accuracy": 0.85,
+          "uncertainty_correct": 0.25,
+          "uncertainty_incorrect": 0.33,
+          "abstention_rate": 0.1,
+          "min_delay": 1,
+          "max_delay": 5,
+          "cost_seconds": 9.0,
+          "accuracy_schedule": [
+            [
+              107,
+              0.95
+            ]
+          ]
+        }
+      ]
+    },
+    "wisconsin": {
+      "reliable": [
+        {
+          "annotator_id": "A",
+          "accuracy": 0.96,
+          "uncertainty_correct": 0.08,
+          "uncertainty_incorrect": 0.22,
+          "abstention_rate": 0.03,
+          "min_delay": 0,
+          "max_delay": 3,
+          "cost_seconds": 7.0,
+          "accuracy_schedule": []
+        },
+        {
+          "annotator_id": "B",
+          "accuracy": 0.9,
+          "uncertainty_correct": 0.12,
+          "uncertainty_incorrect": 0.3,
+          "abstention_rate": 0.03,
+          "min_delay": 0,
+          "max_delay": 2,
+          "cost_seconds": 5.0,
+          "accuracy_schedule": []
+        },
+        {
+          "annotator_id": "C",
+          "accuracy": 0.92,
+          "uncertainty_correct": 0.14,
+          "uncertainty_incorrect": 0.27,
+          "abstention_rate": 0.05,
+          "min_delay": 1,
+          "max_delay": 5,
+          "cost_seconds": 9.0,
+          "accuracy_schedule": []
+        }
+      ],
+      "competence_shift": [
+        {
+          "annotator_id": "A",
+          "accuracy": 0.92,
+          "uncertainty_correct": 0.32,
+          "uncertainty_incorrect": 0.4,
+          "abstention_rate": 0.05,
+          "min_delay": 0,
+          "max_delay": 3,
+          "cost_seconds": 7.0,
+          "accuracy_schedule": [
+            [
+              171,
+              0.55
+            ]
+          ]
+        },
+        {
+          "annotator_id": "B",
+          "accuracy": 0.62,
+          "uncertainty_correct": 0.01,
+          "uncertainty_incorrect": 0.02,
+          "abstention_rate": 0.03,
+          "min_delay": 0,
+          "max_delay": 2,
+          "cost_seconds": 5.0,
+          "accuracy_schedule": []
+        },
+        {
+          "annotator_id": "C",
+          "accuracy": 0.85,
+          "uncertainty_correct": 0.25,
+          "uncertainty_incorrect": 0.33,
+          "abstention_rate": 0.1,
+          "min_delay": 1,
+          "max_delay": 5,
+          "cost_seconds": 9.0,
+          "accuracy_schedule": [
+            [
+              171,
+              0.95
+            ]
+          ]
+        }
+      ]
+    },
+    "lisbon_cp1000": {
+      "reliable": [
+        {
+          "annotator_id": "A",
+          "accuracy": 0.96,
+          "uncertainty_correct": 0.08,
+          "uncertainty_incorrect": 0.22,
+          "abstention_rate": 0.03,
+          "min_delay": 0,
+          "max_delay": 3,
+          "cost_seconds": 7.0,
+          "accuracy_schedule": []
+        },
+        {
+          "annotator_id": "B",
+          "accuracy": 0.9,
+          "uncertainty_correct": 0.12,
+          "uncertainty_incorrect": 0.3,
+          "abstention_rate": 0.03,
+          "min_delay": 0,
+          "max_delay": 2,
+          "cost_seconds": 5.0,
+          "accuracy_schedule": []
+        },
+        {
+          "annotator_id": "C",
+          "accuracy": 0.92,
+          "uncertainty_correct": 0.14,
+          "uncertainty_incorrect": 0.27,
+          "abstention_rate": 0.05,
+          "min_delay": 1,
+          "max_delay": 5,
+          "cost_seconds": 9.0,
+          "accuracy_schedule": []
+        }
+      ],
+      "competence_shift": [
+        {
+          "annotator_id": "A",
+          "accuracy": 0.92,
+          "uncertainty_correct": 0.32,
+          "uncertainty_incorrect": 0.4,
+          "abstention_rate": 0.05,
+          "min_delay": 0,
+          "max_delay": 3,
+          "cost_seconds": 7.0,
+          "accuracy_schedule": [
+            [
+              333,
+              0.55
+            ]
+          ]
+        },
+        {
+          "annotator_id": "B",
+          "accuracy": 0.62,
+          "uncertainty_correct": 0.01,
+          "uncertainty_incorrect": 0.02,
+          "abstention_rate": 0.03,
+          "min_delay": 0,
+          "max_delay": 2,
+          "cost_seconds": 5.0,
+          "accuracy_schedule": []
+        },
+        {
+          "annotator_id": "C",
+          "accuracy": 0.85,
+          "uncertainty_correct": 0.25,
+          "uncertainty_incorrect": 0.33,
+          "abstention_rate": 0.1,
+          "min_delay": 1,
+          "max_delay": 5,
+          "cost_seconds": 9.0,
+          "accuracy_schedule": [
+            [
+              333,
+              0.95
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

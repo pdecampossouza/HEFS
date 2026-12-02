@@ -1,0 +1,1586 @@
+{
+  "count": 395,
+  "all_identical": true,
+  "files": [
+    {
+      "path": "src/hefs/models/__init__.py",
+      "sha256": "b98daa3d7abb0b97b82757d750565889aa26552ad4e375b792e972bae736446d"
+    },
+    {
+      "path": "src/hefs/models/core.py",
+      "sha256": "10e9484ccc425f1168733326ab84a101a2ab32a916520353ab3149cf70297385"
+    },
+    {
+      "path": "src/hefs/models/efnc_exp.py",
+      "sha256": "d2e81283be26ad8689c0e17b5e4624efa826fb819696d64e68528054746826c9"
+    },
+    {
+      "path": "src/hefs/models/efnc_u.py",
+      "sha256": "60f883aa9deeebaf4924fd0234fb9bdd0dedb97703c22715a7a905b6975e5fae"
+    },
+    {
+      "path": "src/hefs/models/efnn_gen.py",
+      "sha256": "79afa31ab832012a2084e7dfa8a52e2707e1f6ead594efc57e69dea2b89689d5"
+    },
+    {
+      "path": "src/hefs/models/partitioning.py",
+      "sha256": "841c354278e2c929437e368d6b7ed21f3327139c72e067afef0e7070534ff086"
+    },
+    {
+      "path": "src/hefs/models/specificity.py",
+      "sha256": "a1b9c3638a2431d918a5f982993aea6f25a10727e08fba525d61a8ee9d309cd6"
+    },
+    {
+      "path": "src/hefs/models/weighted_soda.py",
+      "sha256": "7edda92125aa0caf6aefe6d308cd7ba0afe9a9e02f56447e8f3c09773bd0e5e5"
+    },
+    {
+      "path": "src/hefs/feedback.py",
+      "sha256": "cb3a0e7627ed3be4fdd48c65e1bf75f34bb788f661121fa47917761ce892228f"
+    },
+    {
+      "path": "src/hefs/experts.py",
+      "sha256": "b8776adab0b32ea2272a46e67412b2d5be98e25fe1ee5f49cf16d9a2137590d8"
+    },
+    {
+      "path": "src/hefs/policies.py",
+      "sha256": "143fafc9f9050e58af556e4dbf9760aa80baf59efa13ae82000d319eefcb6062"
+    },
+    {
+      "path": "src/hefs/iefs_adapter.py",
+      "sha256": "2d31e85519ff699af462a1408f8c50aa6086c1e7f87b264c0c64fee3cd2b451f"
+    },
+    {
+      "path": "reference/EFNC-Exp/README.md",
+      "sha256": "8fd656af8b398042b8562056fdbec68b38cd665d181af35cf884f1b4a06ef9c3"
+    },
+    {
+      "path": "reference/EFNC-Exp/example_output/accuracy.png",
+      "sha256": "0a2a364605e485517e6abe34707d694cec214d89aaa51239d0e8ef0fa8a5a991"
+    },
+    {
+      "path": "reference/EFNC-Exp/example_output/expert_geometry.png",
+      "sha256": "46e71af63b3cf142bd3463d9ee62ad72abc44368e1d6c64a53f902887cf0e938"
+    },
+    {
+      "path": "reference/EFNC-Exp/example_output/expert_invariance.png",
+      "sha256": "cc7aabdfd144fb76db19bff3d9d57d63ff930719a1ae1b5a605adea92a26c15c"
+    },
+    {
+      "path": "reference/EFNC-Exp/example_output/feature_relevance.png",
+      "sha256": "709d7cd7fd05b46aae4a00ebddeded0fabed83543ec0702dd47f1e23f1d4cf1a"
+    },
+    {
+      "path": "reference/EFNC-Exp/example_output/final_rules.json",
+      "sha256": "28b691cd96c0a224907e91fcd3acb4f0c777421290648aa9f509231d3458b02a"
+    },
+    {
+      "path": "reference/EFNC-Exp/example_output/initial_rules.json",
+      "sha256": "0327a34cedd234dafbda86e1bda6e652a1b734c9160e825a36505018a9bda2d9"
+    },
+    {
+      "path": "reference/EFNC-Exp/example_output/local_explanation.json",
+      "sha256": "33f7e8c44d95df1c7ed04986c468cad4f3566ce23e939960a10a518c5c254079"
+    },
+    {
+      "path": "reference/EFNC-Exp/example_output/local_explanation.png",
+      "sha256": "675c9399b42fadf4f0aab45a62fef22b8e09dc464e7ead1915378c3f9e807a7f"
+    },
+    {
+      "path": "reference/EFNC-Exp/example_output/memberships.png",
+      "sha256": "7b9ce4f2ed7f7b6ee244069843ec85bf5f3b34e893fec57ec17e9f26f7849100"
+    },
+    {
+      "path": "reference/EFNC-Exp/example_output/persistent_rule.png",
+      "sha256": "0f5b44f5a354a9c0464a41b6f70f4ea01cd494660a76afd9a5eceae494afc875"
+    },
+    {
+      "path": "reference/EFNC-Exp/example_output/rule_card.png",
+      "sha256": "f36bfa44ad56e4b6b37ff178d9823475c9b24a7f5fa38e1e391742649d2056b9"
+    },
+    {
+      "path": "reference/EFNC-Exp/example_output/rule_evolution.png",
+      "sha256": "094c09951795af69f28ef0e1743a4a126ff76ff828c5fd4c5f397702df03640a"
+    },
+    {
+      "path": "reference/EFNC-Exp/example_output/rules_compact.txt",
+      "sha256": "5ca601ce8ac2f2f6e1b43622d6c2e3d9764feeefa29a6dec56622d8f2e395e07"
+    },
+    {
+      "path": "reference/EFNC-Exp/example_output/rules_full.txt",
+      "sha256": "c71f6641920974ae09f8f4dc9060eea5fb233dd2e526687fcb7f781c6a07d253"
+    },
+    {
+      "path": "reference/EFNC-Exp/example_output/stream_log.csv",
+      "sha256": "d85524d14d233f770cbd9f4fc617dbede78e77292d4ea21532a02dbb26088f35"
+    },
+    {
+      "path": "reference/EFNC-Exp/example_output/summary.csv",
+      "sha256": "3c54211c6841fe70114e7f6d0efb39c938b75f9f80df346d37899e7286ca6cda"
+    },
+    {
+      "path": "reference/EFNC-Exp.cff",
+      "sha256": "cd852e7685b7d18b18fd0b984d88b067d95dca7737dd244906221e6dfcf34686"
+    },
+    {
+      "path": "reference/EFNC-U/README.md",
+      "sha256": "a839088b562dcc368fbb0637d36a689fa77109610ef920c19f6f91f60802d3ea"
+    },
+    {
+      "path": "reference/EFNC-U/example_output/accuracy.png",
+      "sha256": "8ef864a60ca5d815b64ba5753c744d4c0a49d63ce956a50d0ba70bd0f176e611"
+    },
+    {
+      "path": "reference/EFNC-U/example_output/allocation.png",
+      "sha256": "0c64ab8143974296f1956653472ed2e47f94323145e6c24e562e02764031de73"
+    },
+    {
+      "path": "reference/EFNC-U/example_output/feature_relevance.png",
+      "sha256": "4d190200ab6a61f9b0edc6990e54905d75f9f228e65c8eaa9c1ea1d27e05908d"
+    },
+    {
+      "path": "reference/EFNC-U/example_output/final_rules.json",
+      "sha256": "d16bcb960e5a15e2def797bc19ed297d394baf1fe175b887c53f578c83f5ee10"
+    },
+    {
+      "path": "reference/EFNC-U/example_output/initial_rules.json",
+      "sha256": "1ab3614c07a6a5f5cce7308499034aca4b6840f31c08c3297635e865395ea861"
+    },
+    {
+      "path": "reference/EFNC-U/example_output/local_explanation.json",
+      "sha256": "382ef30d64b562883f20ce0772e9cfd415942704a07ff6ac4285dbe2405c9fe4"
+    },
+    {
+      "path": "reference/EFNC-U/example_output/local_explanation.png",
+      "sha256": "c3885d7c49be5a1ce2e651b707ab457a2d5b93cad7f448544ccb75b1d1e09bde"
+    },
+    {
+      "path": "reference/EFNC-U/example_output/memberships.png",
+      "sha256": "8f08aa776e178e74b9812847603df6b2c065b1c10af84b6a807477378def87ed"
+    },
+    {
+      "path": "reference/EFNC-U/example_output/persistent_rule.png",
+      "sha256": "617e1141150a58a58b0dd2b522669a7bca7797a28e9ffcb0f37a1dfd2a20cfd6"
+    },
+    {
+      "path": "reference/EFNC-U/example_output/rule_card.png",
+      "sha256": "20af2f72b36fc0fd5c0b04cbf70eb387f3a65874d9b8cd22ddac6ab48d3a015e"
+    },
+    {
+      "path": "reference/EFNC-U/example_output/rule_evolution.png",
+      "sha256": "176fbcacdad5e67904628eb9f3d639531ee95413149f33ce7aca59f0186b27b2"
+    },
+    {
+      "path": "reference/EFNC-U/example_output/rule_uncertainty.png",
+      "sha256": "7665341531dabb132b2fcac9eb2fc59e7fe16971f28b4ae7b012a58b7b12ede9"
+    },
+    {
+      "path": "reference/EFNC-U/example_output/rules_compact.txt",
+      "sha256": "86d3fe7f6dc318a4dab1dcdda66a8b359fa621b2df10547915fe49832bdaf89a"
+    },
+    {
+      "path": "reference/EFNC-U/example_output/rules_full.txt",
+      "sha256": "d18c686c1221112d90afab502db632feb547e84f8755c62bdce6bfa8cc256c24"
+    },
+    {
+      "path": "reference/EFNC-U/example_output/stream_log.csv",
+      "sha256": "f9ac9aa3889888cf1548a21f945eff95afa163564264832103f23d90af94d952"
+    },
+    {
+      "path": "reference/EFNC-U/example_output/summary.csv",
+      "sha256": "4903e2913dd21858411956ba652ab54f607e74ceb810986ec04b34c8a0741d07"
+    },
+    {
+      "path": "reference/EFNC-U.cff",
+      "sha256": "006a8f7bc17735364c77d0b3d69e4569b47ff6c40798a9751320e4913d450299"
+    },
+    {
+      "path": "reference/EFNN-Gen/README.md",
+      "sha256": "1d3e24c0857331820a18b01b5bdce26c0e5e018d159099fedee2c9988fe10b12"
+    },
+    {
+      "path": "reference/EFNN-Gen/example_output/accuracy.png",
+      "sha256": "8cb6b3506102a25708b1a736de466986cc3af3cbcae54aef6fc20245e2bce144"
+    },
+    {
+      "path": "reference/EFNN-Gen/example_output/feature_relevance.png",
+      "sha256": "056ac131b23321fe088d77e11598b5e543fb7ea8e1bf791333b16525d51b1e20"
+    },
+    {
+      "path": "reference/EFNN-Gen/example_output/final_rules.json",
+      "sha256": "1acfcb578d2e2d180e1fd0e6a8f2f7ac145c280cddba7b9cdb7918da27398cb9"
+    },
+    {
+      "path": "reference/EFNN-Gen/example_output/generalist_selection.png",
+      "sha256": "5e1ee7e0455ed3f20e17344b0652d819abe3af6e8aea13ad8920abb93ded9c08"
+    },
+    {
+      "path": "reference/EFNN-Gen/example_output/initial_rules.json",
+      "sha256": "85e3cb15ee5c6bf0638ef5674fb3abe1cc541d7dc60bfd89881fe3195d48dfb8"
+    },
+    {
+      "path": "reference/EFNN-Gen/example_output/local_explanation.json",
+      "sha256": "09f2d598671df99ce3d3d577be3fca9f1af805b92744c3c5c06d8365c98aabcd"
+    },
+    {
+      "path": "reference/EFNN-Gen/example_output/local_explanation.png",
+      "sha256": "3574d8c6f2e957ae7066126bfcbdb9244d8a7eb90d595470b6fd57dced301b91"
+    },
+    {
+      "path": "reference/EFNN-Gen/example_output/memberships.png",
+      "sha256": "a0500cb10c502d763e080ff673aa097b9e2ad5ce164d75be210a8b966ad2d9a0"
+    },
+    {
+      "path": "reference/EFNN-Gen/example_output/persistent_rule.png",
+      "sha256": "e00e4e6aec1137d8e3ddab5f88ad827b7b62ceaeb5ae7a0bd541f0ae6bed6b63"
+    },
+    {
+      "path": "reference/EFNN-Gen/example_output/rule_card.png",
+      "sha256": "20291a9b48e342d4af710e0e7ec7601a7e49b78c125ac06044a1a6faa826aed2"
+    },
+    {
+      "path": "reference/EFNN-Gen/example_output/rule_evolution.png",
+      "sha256": "2990cae67170b70a10d99e5769c143e6cabcc76dd1cff676f422bf94a0daf5e8"
+    },
+    {
+      "path": "reference/EFNN-Gen/example_output/rules_compact.txt",
+      "sha256": "cdb8eb1f71373fab6f62870dd6bd2546951d809fc308d932854092b9b6d057f3"
+    },
+    {
+      "path": "reference/EFNN-Gen/example_output/rules_full.txt",
+      "sha256": "183258b218098c00f520c7387e232d94f7c5ff11c0abfd1a5472e5f57394436b"
+    },
+    {
+      "path": "reference/EFNN-Gen/example_output/stream_log.csv",
+      "sha256": "8a6b536b106639882f223e483fbe60be52b621ab2aa2e756187d8dc654dee300"
+    },
+    {
+      "path": "reference/EFNN-Gen/example_output/summary.csv",
+      "sha256": "1da021484d10d733f2a80e4c66f38918883cb010e25492a9038012da6a1d9e96"
+    },
+    {
+      "path": "reference/EFNN-Gen.cff",
+      "sha256": "c54cb15830c5b8a5d6419f001ccd900c7e4cbb0e25e21abb7671bab8b94de59e"
+    },
+    {
+      "path": "reference/SOURCE_MANIFEST.json",
+      "sha256": "32c5ee4240b9492be996a042a284e15db3043c2abbced5ed252340afce6482b9"
+    },
+    {
+      "path": "example_output/audit/budget_u_Full_labels/evaluation.csv",
+      "sha256": "6dc84ef9af57e2cd3dc4070d1fe7e3abe174cf952e4156a3f8911a38ec88b74b"
+    },
+    {
+      "path": "example_output/audit/budget_u_Full_labels/events.jsonl",
+      "sha256": "2cdc897fefcb0502e82330415c0ba49a5b13248bc54b1b6d1b455f200edab138"
+    },
+    {
+      "path": "example_output/audit/budget_u_Full_labels/final_rules.json",
+      "sha256": "10740dfe97d8c71fc6f7c4e080bc69853a8c9f9453353a06eb46e152b4c50747"
+    },
+    {
+      "path": "example_output/audit/budget_u_Full_labels/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "example_output/audit/budget_u_Full_labels/local_before_after.json",
+      "sha256": "38838727167e00223e2469df5fbb519abbe29d5576ea29a4d8c8901a50efb0f1"
+    },
+    {
+      "path": "example_output/audit/budget_u_Full_labels/rules_full.txt",
+      "sha256": "460c9d81a1a350e938a2ef06cb045f3e12ac3bc0038c4f35262aadcfd452fc60"
+    },
+    {
+      "path": "example_output/audit/budget_u_Full_labels/summary.json",
+      "sha256": "7ee21940a0577270b9836efd072a879758d8ec78132682cd43deaa3895df8642"
+    },
+    {
+      "path": "example_output/audit/budget_u_No_online_labels/evaluation.csv",
+      "sha256": "ceae90fae951fe5f7ae5b1b520d8297bbc365dd8e7869197032f31574f563988"
+    },
+    {
+      "path": "example_output/audit/budget_u_No_online_labels/events.jsonl",
+      "sha256": "7aa0f36e825ad888043b0bc6a5d8ad86d6b6e65ecc0b843ee70ec0be3793aa68"
+    },
+    {
+      "path": "example_output/audit/budget_u_No_online_labels/final_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "example_output/audit/budget_u_No_online_labels/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "example_output/audit/budget_u_No_online_labels/local_before_after.json",
+      "sha256": "3ea0b52a2c6ca7e48135acf275f360abb578e506a1e940ff10bb4cfe02b7dba5"
+    },
+    {
+      "path": "example_output/audit/budget_u_No_online_labels/rules_full.txt",
+      "sha256": "b6d624349c514f8d3ba10558c59ca5d67b23ae19980bf7262d99293eba6ecc89"
+    },
+    {
+      "path": "example_output/audit/budget_u_No_online_labels/summary.json",
+      "sha256": "b0432b0ccbf341a1556002a5d283db6999dec9cd10b3f88ccdbcfe13fe7c9cc9"
+    },
+    {
+      "path": "example_output/audit/budget_u_Random_fixed_quota/evaluation.csv",
+      "sha256": "34e4f2934d1e06a7a442a8a55f39a5764b2133fa1046f9000e37ac8821ca94b5"
+    },
+    {
+      "path": "example_output/audit/budget_u_Random_fixed_quota/events.jsonl",
+      "sha256": "f63acece3ddbc2867b4bacfdfb6e78689d563dc4aafdeb645d16cf7c5c4897b9"
+    },
+    {
+      "path": "example_output/audit/budget_u_Random_fixed_quota/final_rules.json",
+      "sha256": "c3357af8fbb71a271bb21bddcf06cf231ab0d570bd33faf50125b4b6b9dbba58"
+    },
+    {
+      "path": "example_output/audit/budget_u_Random_fixed_quota/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "example_output/audit/budget_u_Random_fixed_quota/local_before_after.json",
+      "sha256": "7daf89b28cc161e80f12bc1ecab7073f7a5169a168dc6750acc1ed12d9a81824"
+    },
+    {
+      "path": "example_output/audit/budget_u_Random_fixed_quota/rules_full.txt",
+      "sha256": "9a5d162d2cf07af4496879271a981b5d8bc5cca5da22b9bed8e6eb18274202c1"
+    },
+    {
+      "path": "example_output/audit/budget_u_Random_fixed_quota/summary.json",
+      "sha256": "2af20fa446d7bbadf8f207d401d3ee70f074d2537715abc399993f279492bcfb"
+    },
+    {
+      "path": "example_output/audit/budget_u_Score_margin__cap/evaluation.csv",
+      "sha256": "c2fc0111b246812ed9b18135c34632b6bdcbeebfbe34f8f2f04f0279578fcf62"
+    },
+    {
+      "path": "example_output/audit/budget_u_Score_margin__cap/events.jsonl",
+      "sha256": "a7a5e0e5ece90b6bc63898da232cae6e1e6c19fd2e33eb2e269a7d4541c5ab47"
+    },
+    {
+      "path": "example_output/audit/budget_u_Score_margin__cap/final_rules.json",
+      "sha256": "ba3985f367db36e36438723a05786eb953739d5e87b32725e4aa8a32a824a369"
+    },
+    {
+      "path": "example_output/audit/budget_u_Score_margin__cap/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "example_output/audit/budget_u_Score_margin__cap/local_before_after.json",
+      "sha256": "295d3ba2f70a0b473af36c9d65396a932281647b39a02f8406f9fb6a011e3a76"
+    },
+    {
+      "path": "example_output/audit/budget_u_Score_margin__cap/rules_full.txt",
+      "sha256": "51a576f40cc46ce2d0b59d59a65bcae74d7e757ddd7439dd344e26b2d727ab09"
+    },
+    {
+      "path": "example_output/audit/budget_u_Score_margin__cap/summary.json",
+      "sha256": "f571589a4996524f16c62c9a7ae4a6a5ce28e2b570080d7d508e454c1dc22b91"
+    },
+    {
+      "path": "example_output/audit/native_exp_Expert___blind/evaluation.csv",
+      "sha256": "0a755b44c782d2c3d04ca73576212ae2916bba5f0db20fe34cde845b882f261c"
+    },
+    {
+      "path": "example_output/audit/native_exp_Expert___blind/events.jsonl",
+      "sha256": "2fc13188d23ee9e5611cdbb9581a2be4dd2091e51452be018f31d8bcdcef22c9"
+    },
+    {
+      "path": "example_output/audit/native_exp_Expert___blind/final_rules.json",
+      "sha256": "0541449aedd3795f5759cf3a4cfe00c76db02b898e1eca8cbcc8d251f580617c"
+    },
+    {
+      "path": "example_output/audit/native_exp_Expert___blind/initial_rules.json",
+      "sha256": "c0e87da68d6381cd159180e444c61be36404b082ad284969a0b54d33543add80"
+    },
+    {
+      "path": "example_output/audit/native_exp_Expert___blind/local_before_after.json",
+      "sha256": "7df13b1fcaa8a2dc77ec62ad1ba16becaf77c9af9702b8ae9a22ef4b82016601"
+    },
+    {
+      "path": "example_output/audit/native_exp_Expert___blind/protected_trace.csv",
+      "sha256": "dfea9580f6920c23af2629ce684feca7a82c0920b5e645dda2717c10f8135869"
+    },
+    {
+      "path": "example_output/audit/native_exp_Expert___blind/rules_full.txt",
+      "sha256": "da65f9227c7acda0c9a3e49e73077c7efb2f37532886a1d386bf584b093fce93"
+    },
+    {
+      "path": "example_output/audit/native_exp_Expert___blind/summary.json",
+      "sha256": "271520e24296c684ff3d1e224052b24cce6ed300fd7dab2d6ed5a6c4a7463600"
+    },
+    {
+      "path": "example_output/audit/native_exp_Expert___uncertainty/evaluation.csv",
+      "sha256": "bbe8cc46eca02a6854ac22b2f926190de9e7be12928c2c726b6e4c785afe8f00"
+    },
+    {
+      "path": "example_output/audit/native_exp_Expert___uncertainty/events.jsonl",
+      "sha256": "3bb294503e0a696843b1e5cbac7463454a5b535c88ef2a25c0ef3c4e8b89dfca"
+    },
+    {
+      "path": "example_output/audit/native_exp_Expert___uncertainty/final_rules.json",
+      "sha256": "b9bc412e54c50df203d2c45a62d4bc9aa9c81931209a6e640dd17587b40b50e5"
+    },
+    {
+      "path": "example_output/audit/native_exp_Expert___uncertainty/initial_rules.json",
+      "sha256": "c0e87da68d6381cd159180e444c61be36404b082ad284969a0b54d33543add80"
+    },
+    {
+      "path": "example_output/audit/native_exp_Expert___uncertainty/local_before_after.json",
+      "sha256": "5b0c876287adbbd8ae6517b7257fc521ce56ff622bebfd65618f82e15ac9501c"
+    },
+    {
+      "path": "example_output/audit/native_exp_Expert___uncertainty/protected_trace.csv",
+      "sha256": "dfea9580f6920c23af2629ce684feca7a82c0920b5e645dda2717c10f8135869"
+    },
+    {
+      "path": "example_output/audit/native_exp_Expert___uncertainty/rules_full.txt",
+      "sha256": "0dccd4285709ab3b3936396c87861680aaea1ddc942a7a601baefdab151dbe0c"
+    },
+    {
+      "path": "example_output/audit/native_exp_Expert___uncertainty/summary.json",
+      "sha256": "271520e24296c684ff3d1e224052b24cce6ed300fd7dab2d6ed5a6c4a7463600"
+    },
+    {
+      "path": "example_output/audit/native_exp_No_expert___blind/evaluation.csv",
+      "sha256": "1b03c59a6b2c329f0daf4aedad10adb19f5bf87c3cb70065ec7bf15609d78368"
+    },
+    {
+      "path": "example_output/audit/native_exp_No_expert___blind/events.jsonl",
+      "sha256": "a3762fce4ed661410fe9b15a32320e789219ef06cf66dab9e4ec5a27f9f7f9f8"
+    },
+    {
+      "path": "example_output/audit/native_exp_No_expert___blind/final_rules.json",
+      "sha256": "dbbb453e59d3e6d7f1cc912ac537adfb295796b3fbaf334e3bc81cfe53c23c21"
+    },
+    {
+      "path": "example_output/audit/native_exp_No_expert___blind/initial_rules.json",
+      "sha256": "d2321ed428eff917b200b9613b07e5c713b5e210bd40cd3778b99f3e1f656b8e"
+    },
+    {
+      "path": "example_output/audit/native_exp_No_expert___blind/local_before_after.json",
+      "sha256": "136d34962a28d9fc57019c86b2ecfbeb959b47804846217abe9f2420f97c93de"
+    },
+    {
+      "path": "example_output/audit/native_exp_No_expert___blind/rules_full.txt",
+      "sha256": "d783bddc014227be042832625946c386b2b60d26766e8f89486a8956fa9a1366"
+    },
+    {
+      "path": "example_output/audit/native_exp_No_expert___blind/summary.json",
+      "sha256": "883b72ef355d3f09c9833fd2e6055368b518045293929dd6359877a585c3fb69"
+    },
+    {
+      "path": "example_output/audit/native_exp_Uncertainty_only/evaluation.csv",
+      "sha256": "40689840ac53ceb75c89794d486d714a6f79cca5eba510b76b2efede39a2a433"
+    },
+    {
+      "path": "example_output/audit/native_exp_Uncertainty_only/events.jsonl",
+      "sha256": "d77052d904dee34dd710c3382fcb1c4710278de65593bd8e098a518723067a26"
+    },
+    {
+      "path": "example_output/audit/native_exp_Uncertainty_only/final_rules.json",
+      "sha256": "b1ac9a7f4369de682282e4abc90821e77b9ff27db366cfcc076fbf6bb3f8591d"
+    },
+    {
+      "path": "example_output/audit/native_exp_Uncertainty_only/initial_rules.json",
+      "sha256": "d2321ed428eff917b200b9613b07e5c713b5e210bd40cd3778b99f3e1f656b8e"
+    },
+    {
+      "path": "example_output/audit/native_exp_Uncertainty_only/local_before_after.json",
+      "sha256": "28f9f854872cdccdf953ce389aed09b0d0d78dd06d852757b73be85f18426ead"
+    },
+    {
+      "path": "example_output/audit/native_exp_Uncertainty_only/rules_full.txt",
+      "sha256": "10a255d53acdaac25f7fe45a6b95112b2e061309252b6565afa91294a20bb4db"
+    },
+    {
+      "path": "example_output/audit/native_exp_Uncertainty_only/summary.json",
+      "sha256": "883b72ef355d3f09c9833fd2e6055368b518045293929dd6359877a585c3fb69"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_0/evaluation.csv",
+      "sha256": "cd0d5a0f6e34cef44f6a13831428be4830bda5071c12d71f92e145c86e309aa4"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_0/events.jsonl",
+      "sha256": "f19749bb465b21df41228a2e5df33a7eaedb3cea5d81e209f27bef8c0e909a8e"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_0/final_rules.json",
+      "sha256": "1869e4552d0c7c46568d0d109fd6306378b2d937b386e643cad531314f3979dd"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_0/initial_rules.json",
+      "sha256": "91ff8631723c68a59572f0a0023e1ee59214022cf475b9eab8543b24ed060ed3"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_0/local_before_after.json",
+      "sha256": "1f257d11ca874a464cd5d154394c90c6bafd0f76cd47728c65a1f45bb129c4b7"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_0/rules_full.txt",
+      "sha256": "3e6d19829006b43297988a5ef840d4aea51b331dbdcfafeb13a2c607147087e8"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_0/summary.json",
+      "sha256": "becab680f66437384366a9e986905608f1120a9defa2de94d681f6b624875525"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_1/evaluation.csv",
+      "sha256": "c17ecebb30871d702551853ab3393078f242e8ffee4182afb27ce6adbf2357e7"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_1/events.jsonl",
+      "sha256": "9d9273d99c076de32abefd4954e1969230997a5876237f761de54cd2e146b4a8"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_1/final_rules.json",
+      "sha256": "8d75f3cecaffc699ffbd6fb85f1fc6f8314714209239cfbd2bbd40dd17148361"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_1/initial_rules.json",
+      "sha256": "f10486f342a90b1c4b4de4b5b138dc5945fa6a553b8ad7185b267a743f96acdf"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_1/local_before_after.json",
+      "sha256": "2cdac8845367898d89fb15485bbdfe2d37098a7b7630987fde563f219b8e81d9"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_1/protected_trace.csv",
+      "sha256": "5c028b9f87dc54b7c85ba31187f18701c66e7e8e8ef3117b94a957a3e14d5b6e"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_1/rules_full.txt",
+      "sha256": "b506b1540ed41af65079e9d74e59a9311e3039fe2672c88301a046083f215dec"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_1/summary.json",
+      "sha256": "de394210fc61e05ac5b342f90c464bd50e90a0fc1af0ef635fe699671f7a4582"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_2/evaluation.csv",
+      "sha256": "02dba95efc6d0ac674fa189108b7769b8e33502b99c3c0c615423c924663c3de"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_2/events.jsonl",
+      "sha256": "e78616a2679105914bc694eb48126a7a0f42cfc0442eff26463022eb858ac1cc"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_2/final_rules.json",
+      "sha256": "b63739b3149c1e5e79fb04971500ab2f5a72b5fcc75ce48c7733ec49bdde360a"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_2/initial_rules.json",
+      "sha256": "29a0fde209ec3b50cca9cd1f5b39fec77f139708b7e3347ca36d5ae845590e45"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_2/local_before_after.json",
+      "sha256": "6f2ab8f62dc5dd0a8bfbb74ef8973de01f5183de7c65a98b022aa5833cfe5628"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_2/protected_trace.csv",
+      "sha256": "dda2620c26d2d72acfa59f7692d5e6306147f6f42ed48e7de80dcb96eb2bd621"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_2/rules_full.txt",
+      "sha256": "f0d8fb4c2c46c95bdbedbfbabdb8cba62f6317811c1960020cb4da5d0d477c4f"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_2/summary.json",
+      "sha256": "4bac3fdabaa5df15a8932be4224c9e7a8348fa28467b3e24b0f6c60a0cf1b487"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_4/evaluation.csv",
+      "sha256": "32237634a4116f54b5e56bf241d0327dfca7d304882214aff6bff7dc61bcf61a"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_4/events.jsonl",
+      "sha256": "8adf787bda9182d462f772c2b59feab4b63b2eed4bb0f53fe1970ab9752359fc"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_4/final_rules.json",
+      "sha256": "7516a3ebb15958d2abed6dbf1e3d49dfa741b6025d1f0780967abdcf474f7c50"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_4/initial_rules.json",
+      "sha256": "a879c14c4b9b089c8b45991d175fa04116c102fce9fbe127d109407ee492f993"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_4/local_before_after.json",
+      "sha256": "0cdf47155394b6f264473b0ad4c4f4b007ba22cfb352b245556ed7600d34cef0"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_4/protected_trace.csv",
+      "sha256": "1cf24010471e2c34ba4ce659369840c3f110cfa588eb40d6efed08dbdeeb8d97"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_4/rules_full.txt",
+      "sha256": "8a929159f6c68894e3bf89159c5718bfb3d0c72a17a5f06c35f247c09f8dead5"
+    },
+    {
+      "path": "example_output/audit/native_gen_eta_4/summary.json",
+      "sha256": "9d6fa3ee89e59c63e95401e771e8e31d5ae9e46fa24bc734ca4012b279f6eb5f"
+    },
+    {
+      "path": "example_output/audit/native_u_Blind_labels/evaluation.csv",
+      "sha256": "328ba697a793604ce89c5fb704d340a8a0a3668880e7a5be5a7cc31716be35d6"
+    },
+    {
+      "path": "example_output/audit/native_u_Blind_labels/events.jsonl",
+      "sha256": "077e4d821c7b1cc8d04bc330ba5c2aa95aa9c1be7fe7587232c0fe108ece0cd8"
+    },
+    {
+      "path": "example_output/audit/native_u_Blind_labels/final_rules.json",
+      "sha256": "95fdc39c25b59c051b55aa511800ea65224ae50bbb7b86382ed8657d6eb21172"
+    },
+    {
+      "path": "example_output/audit/native_u_Blind_labels/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "example_output/audit/native_u_Blind_labels/local_before_after.json",
+      "sha256": "065e2bd0e15e313507f1c37c34085e7e2217f35480c9adfa034bca075a926df7"
+    },
+    {
+      "path": "example_output/audit/native_u_Blind_labels/rules_full.txt",
+      "sha256": "4cbba5193891725b422b4ca8a17a0c7327685b7809fc847f9aff6817aa8807be"
+    },
+    {
+      "path": "example_output/audit/native_u_Blind_labels/summary.json",
+      "sha256": "7ee21940a0577270b9836efd072a879758d8ec78132682cd43deaa3895df8642"
+    },
+    {
+      "path": "example_output/audit/native_u_Clean_labels__reference/evaluation.csv",
+      "sha256": "76237ca213890b9b5a9565d43a3fb1b5d8c50af941ffc716e021b1766b8b3c80"
+    },
+    {
+      "path": "example_output/audit/native_u_Clean_labels__reference/events.jsonl",
+      "sha256": "12cfa20197d3561d6b80794b15de97256ae734b6d415283f8991483a8b44433a"
+    },
+    {
+      "path": "example_output/audit/native_u_Clean_labels__reference/final_rules.json",
+      "sha256": "f029e99b849f5d0f7e1c46f530b5634152a24b7df830c03da17507da592b86e4"
+    },
+    {
+      "path": "example_output/audit/native_u_Clean_labels__reference/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "example_output/audit/native_u_Clean_labels__reference/local_before_after.json",
+      "sha256": "fe2b559cf69842d03cabe9e8adfaabdd6b6c5a56d1d2d0c0429192fb243208c3"
+    },
+    {
+      "path": "example_output/audit/native_u_Clean_labels__reference/rules_full.txt",
+      "sha256": "dbc949f1cb36f29162556f706034bd762b990cf7870dd0d9ab4c411d51a74eec"
+    },
+    {
+      "path": "example_output/audit/native_u_Clean_labels__reference/summary.json",
+      "sha256": "7ee21940a0577270b9836efd072a879758d8ec78132682cd43deaa3895df8642"
+    },
+    {
+      "path": "example_output/audit/native_u_EFNC_U/evaluation.csv",
+      "sha256": "6dc84ef9af57e2cd3dc4070d1fe7e3abe174cf952e4156a3f8911a38ec88b74b"
+    },
+    {
+      "path": "example_output/audit/native_u_EFNC_U/events.jsonl",
+      "sha256": "2cdc897fefcb0502e82330415c0ba49a5b13248bc54b1b6d1b455f200edab138"
+    },
+    {
+      "path": "example_output/audit/native_u_EFNC_U/final_rules.json",
+      "sha256": "10740dfe97d8c71fc6f7c4e080bc69853a8c9f9453353a06eb46e152b4c50747"
+    },
+    {
+      "path": "example_output/audit/native_u_EFNC_U/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "example_output/audit/native_u_EFNC_U/local_before_after.json",
+      "sha256": "38838727167e00223e2469df5fbb519abbe29d5576ea29a4d8c8901a50efb0f1"
+    },
+    {
+      "path": "example_output/audit/native_u_EFNC_U/rules_full.txt",
+      "sha256": "460c9d81a1a350e938a2ef06cb045f3e12ac3bc0038c4f35262aadcfd452fc60"
+    },
+    {
+      "path": "example_output/audit/native_u_EFNC_U/summary.json",
+      "sha256": "7ee21940a0577270b9836efd072a879758d8ec78132682cd43deaa3895df8642"
+    },
+    {
+      "path": "example_output/exp_comparison.png",
+      "sha256": "ffc0580295c246e968b58425be24599dee9066bf0e5c9fc86a9a3fd0bdbe8242"
+    },
+    {
+      "path": "example_output/exp_local_feedback.png",
+      "sha256": "3aad8361f75079b84821399a043641580a3e4bec99ceeed168c2801becb16746"
+    },
+    {
+      "path": "example_output/exp_protected.png",
+      "sha256": "7d366124d8f34026f2b653823791f24f4a2260ae05c7c7a909988a7bcbb8c309"
+    },
+    {
+      "path": "example_output/exp_stream.png",
+      "sha256": "18b7a539cae523054499abd6fca8401092ca03be5bbfad7fcde423b862c84e48"
+    },
+    {
+      "path": "example_output/feedback_efficiency.png",
+      "sha256": "c48a04623d958fb02500e2c7932c12c163c912f779d6c051e74507cd7bee611c"
+    },
+    {
+      "path": "example_output/gen_comparison.png",
+      "sha256": "52255deec886cb0dcc9839d29a55f6f37edf1313b14407f05148fbb285d835a1"
+    },
+    {
+      "path": "example_output/gen_protected.png",
+      "sha256": "5ba0a1ff8767b2a8a459a59896b7999bc4c81fad283fc03272b192d9a022ee26"
+    },
+    {
+      "path": "example_output/gen_stream.png",
+      "sha256": "38ed17f6f1d5c150cdb8a5e275892d4f815d4f507c3619d10c6288c7ff49bbe0"
+    },
+    {
+      "path": "example_output/means.csv",
+      "sha256": "8fc4e8fefc64961910126b326237f1bef5067937beed5b8ffbfa603d4cec3d59"
+    },
+    {
+      "path": "example_output/protocol.json",
+      "sha256": "5b8e4c27ab7363b865660dcfd460908cf82df0f81543084ac76d84e81faca2d0"
+    },
+    {
+      "path": "example_output/summary.csv",
+      "sha256": "67818c2810c8ab347d69097651c1ccb8a636a37ea83ee0a32116c195dc522d70"
+    },
+    {
+      "path": "example_output/u_allocation.png",
+      "sha256": "c41566d14428fe33a04c28ca5c34cb53955f4855c4cd62484bf716f93f18b854"
+    },
+    {
+      "path": "example_output/u_comparison.png",
+      "sha256": "9baeb1bd42a63d8fa5ac354d9af79521af3305008a7b955d4580312e6bb5937f"
+    },
+    {
+      "path": "example_output/u_stream.png",
+      "sha256": "41d9ab68c695b9cafed606d794a2f36400aa7a3336dfcff7bd05edbfaddd5a05"
+    },
+    {
+      "path": "example_output/validation.json",
+      "sha256": "4f37fb788e2472c096993c3e859a0b74c29d8aa573e4b40cf1045503773c98bf"
+    },
+    {
+      "path": "panel_output/aggregation_outcomes.png",
+      "sha256": "002f984996d24090b76a34ff095860be82455da4ea0bee67fc31917651ac6778"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_confidence/evaluation.csv",
+      "sha256": "157fca033a29b85515e81574c39af32b903aa7391f67625203c10210f43b0c83"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_confidence/events.jsonl",
+      "sha256": "84bfe0d0845d74bfab1c259ed3f43747368dcbbc96464a7d7da480119dc86c0c"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_confidence/final_rules.json",
+      "sha256": "faeaf4f128aca0e7d8fe4440ce5f8a46bfefa333f5f2679fb9f16f53b2418ad5"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_confidence/iefs_metrics.csv",
+      "sha256": "4b68961faacc3d2b91b217ac89cd8c7e77803003f2486c7abe24ed44d31bd24f"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_confidence/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_confidence/protocol.json",
+      "sha256": "717d75f558a2319c9a445b2d4446a9c8429dbe540ed6969febfc1bfc4594351a"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_confidence/reliability_trace.csv",
+      "sha256": "945a182e1707bd683022e7d594529c089e78b975b49860ceb0d32bcfa2a886bd"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_confidence/summary.json",
+      "sha256": "1719aa5b09e2a215bc7d6b78cd614a4b00e6bb2f511f2bdba155a4f1fd916c0e"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_frozen/evaluation.csv",
+      "sha256": "c7aaa5e9ab6a2968df4cad5fd435e30055d9047c3c488ea4bc77ac1505a62fb0"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_frozen/events.jsonl",
+      "sha256": "a907fed340e7c19cdc3a1d9044574fb1e5144b5e9e53381f3ee1bd9b2caf9552"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_frozen/final_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_frozen/iefs_metrics.csv",
+      "sha256": "a461ad78c23c60a97b5e6880c6296505588e981f33ba4dd931aa47a148308518"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_frozen/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_frozen/protocol.json",
+      "sha256": "fcab723610d91c4363d0d1fecace8474cd98454e17cddd7b073dfaeeee6ef389"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_frozen/reliability_trace.csv",
+      "sha256": "6fba0b67e9c802c82163e3121e77dea4ad073ba97b76a74ab4769306c7694e26"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_frozen/summary.json",
+      "sha256": "a416cce98286bb2380020fa9477c05caff89a0e9106148f2642bb1e9c07a3b07"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_hybrid/evaluation.csv",
+      "sha256": "0583df7e82b20d973b9fdf791416333ab0ceaa6b16ecfcff77104ed88a03d573"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_hybrid/events.jsonl",
+      "sha256": "2b3ee0e8355676f1d1eedcd937732f9275b81bfaee01eeddb20150989e261cd2"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_hybrid/final_rules.json",
+      "sha256": "4d1f65abffab36ac72380f4995eb6ad05ff6ee24515af17c9120817ac9569f82"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_hybrid/iefs_metrics.csv",
+      "sha256": "292d0e5fd915b085d27da8743def65a1fd683bc6848335a14d7c3a614a2bc723"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_hybrid/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_hybrid/protocol.json",
+      "sha256": "3a094250ef0319c1ccac360f046527f8275879cd6f08dc97ee0ebc2ca45af849"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_hybrid/reliability_trace.csv",
+      "sha256": "945a182e1707bd683022e7d594529c089e78b975b49860ceb0d32bcfa2a886bd"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_hybrid/summary.json",
+      "sha256": "51e4e767ee0a6f3eade7de446fe800751494c89bd1f441a8dbc2185a9398330d"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_majority/evaluation.csv",
+      "sha256": "95a68aee79f73a77f0259b2869bbe3ac42653e85252c000cd6c62aad7dcafe85"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_majority/events.jsonl",
+      "sha256": "8152d1f500dfacc571d8cdb50184855931fd9afdbf52bc97fa6d0e8be46678d2"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_majority/final_rules.json",
+      "sha256": "b913567ce9a7aaa20206fede570f8f8389476f3008608ee229956daaca3c2f14"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_majority/iefs_metrics.csv",
+      "sha256": "f791ef3b6b8c450fda940c78f4e541b116646af44199b64eb0387664fef69b65"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_majority/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_majority/protocol.json",
+      "sha256": "fcab723610d91c4363d0d1fecace8474cd98454e17cddd7b073dfaeeee6ef389"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_majority/reliability_trace.csv",
+      "sha256": "b66c737e688b6935c096a51251d3ccdd59de137bd23b608d19ffd8dbcfbec50f"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_majority/summary.json",
+      "sha256": "1f2a464b18e995bf4c4e2875766d5412d77306b2b22a84ae6b35ed486339e3b8"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_recent_reliability/evaluation.csv",
+      "sha256": "12797583e20474482a1164a300b4e1ce69dc3101f5596f2a9c2e177f339b2950"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_recent_reliability/events.jsonl",
+      "sha256": "d82261af5a81fe1b5b42a932011b173aa7714d49347bdc138d5f7d114f09e76a"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_recent_reliability/final_rules.json",
+      "sha256": "b1128391e57191b1b6aebc171e38476738c864c90b33fd1bb62c432a21ace717"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_recent_reliability/iefs_metrics.csv",
+      "sha256": "89c01cc3c9fea9c5e7beb5d24579ae9ac8bdd1d2018157f61a005f5cbb5bd100"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_recent_reliability/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_recent_reliability/protocol.json",
+      "sha256": "56b00e60ca7671751f06acdc28e32d3af8b56a8208d13ffd4f012ad0d898a95a"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_recent_reliability/reliability_trace.csv",
+      "sha256": "76b6d9812a47214a9d48184b00bcb22d7bc13193d7cf139fc98535cd399ec25a"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_recent_reliability/summary.json",
+      "sha256": "e8c49736e7d5560b7310e1c658a1dcfce21669a0ae99213bed6a1f847d378018"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_reliability/evaluation.csv",
+      "sha256": "c299e7335d32b48fb1b879e47d4695e5d7e2c3cd38a7f0369f8f1d9d0e66b079"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_reliability/events.jsonl",
+      "sha256": "da60d4283d48ee7676823d7a94cd984a84ff29f135cd7bcd71a5910492d56d92"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_reliability/final_rules.json",
+      "sha256": "3dfa9c2ee7dd7dddb91a45e223012f1b26cb0f6e1196161faa2ec537e61bf7f9"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_reliability/iefs_metrics.csv",
+      "sha256": "26a8d56bcfb54d15e95bfba7559e3d7a95b1e1f39db766b8d0b0f8d3d42d47bc"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_reliability/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_reliability/protocol.json",
+      "sha256": "1dcc927f329ae2dae05104ec25bea894bf45918abbb71c647dbb5a06c3552bc0"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_reliability/reliability_trace.csv",
+      "sha256": "32b786273e6fbcdfe437ad28534169517136d9c5e54e41f28eb7340527c05ad5"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_reliability/summary.json",
+      "sha256": "34fcc64882061e521a6409639b8e07a16e808242490b9d737a75c55c7edc427a"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_single_A/evaluation.csv",
+      "sha256": "f3e5d4a571cbc5da6b68b18b51e750fe249de15fffb61373445a0eab0e6faa7f"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_single_A/events.jsonl",
+      "sha256": "1c1a323de99a5a708f8e4ae815e689c105e61226453c2ea6d9db5f944ac90d09"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_single_A/final_rules.json",
+      "sha256": "a00e7740256b0df139504e51660f6d6368c2e84a06ba840f92fb26d1001f78c1"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_single_A/iefs_metrics.csv",
+      "sha256": "f89fde004f8fc6e47632ede4719366cc4742ee32eead7676f9dd66c8114e7b62"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_single_A/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_single_A/protocol.json",
+      "sha256": "fcab723610d91c4363d0d1fecace8474cd98454e17cddd7b073dfaeeee6ef389"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_single_A/reliability_trace.csv",
+      "sha256": "96355c4d49eae4f63cffd913d1d9f39b07f4a5f1472a29539d816667b10bea20"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_single_A/summary.json",
+      "sha256": "b1c7dd3444e8b482b8ad61c04d3d757471234b497dce8804d9d67120ad7da296"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_single_B/evaluation.csv",
+      "sha256": "a83879ef311947a20eec7b280775687c8507e8be889055dc489a70fe444d170f"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_single_B/events.jsonl",
+      "sha256": "8a563aa7a8b58a644e918fd046968716b4bae5e59be10e4d7924b27864660e83"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_single_B/final_rules.json",
+      "sha256": "aa586e2eadba06636da5cd88372d6e75aa1cbd345d9455c213fcaf7ce8caedc9"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_single_B/iefs_metrics.csv",
+      "sha256": "c1a68706a140d12ea4cf4336d9e4f84e1a7c503f18c29aeae6c863f0f7ca8828"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_single_B/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_single_B/protocol.json",
+      "sha256": "fcab723610d91c4363d0d1fecace8474cd98454e17cddd7b073dfaeeee6ef389"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_single_B/reliability_trace.csv",
+      "sha256": "c8a06e36f2f582e3a78fbc11564c1ed5fc416e1fe9e9b71ad31a37600295b584"
+    },
+    {
+      "path": "panel_output/audit/competence_shift_single_B/summary.json",
+      "sha256": "65088537f64bc4cb25a70dfe5eb6dc681cc3e12ee34a924c9653f3ff9c20cd87"
+    },
+    {
+      "path": "panel_output/audit/delayed_confidence/evaluation.csv",
+      "sha256": "4666ac858e4f9152d620fcd30e37b06fe6e17b4f441c2e6faae99c0e1b1a4676"
+    },
+    {
+      "path": "panel_output/audit/delayed_confidence/events.jsonl",
+      "sha256": "0e7315df6f17389d3dd1e122039ab054617a74147a8e413b876addb66fb6d4af"
+    },
+    {
+      "path": "panel_output/audit/delayed_confidence/final_rules.json",
+      "sha256": "2b2e4184f84ab88a895787ba9769ca29594570a7f678bdbde56ac633de8315de"
+    },
+    {
+      "path": "panel_output/audit/delayed_confidence/iefs_metrics.csv",
+      "sha256": "2015419649549909377c1ad3711a97da461bc7b1f060a0d8501456565bb2c4a5"
+    },
+    {
+      "path": "panel_output/audit/delayed_confidence/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/delayed_confidence/protocol.json",
+      "sha256": "717d75f558a2319c9a445b2d4446a9c8429dbe540ed6969febfc1bfc4594351a"
+    },
+    {
+      "path": "panel_output/audit/delayed_confidence/reliability_trace.csv",
+      "sha256": "a48b70669623576b583c999a977e47def221fc1c067bf292a073a8bba613a42f"
+    },
+    {
+      "path": "panel_output/audit/delayed_confidence/summary.json",
+      "sha256": "0a62374414f14e4ddf7259af796178076965a15f82759ff4db344ecb95dbc0eb"
+    },
+    {
+      "path": "panel_output/audit/delayed_frozen/evaluation.csv",
+      "sha256": "c7aaa5e9ab6a2968df4cad5fd435e30055d9047c3c488ea4bc77ac1505a62fb0"
+    },
+    {
+      "path": "panel_output/audit/delayed_frozen/events.jsonl",
+      "sha256": "a907fed340e7c19cdc3a1d9044574fb1e5144b5e9e53381f3ee1bd9b2caf9552"
+    },
+    {
+      "path": "panel_output/audit/delayed_frozen/final_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/delayed_frozen/iefs_metrics.csv",
+      "sha256": "a461ad78c23c60a97b5e6880c6296505588e981f33ba4dd931aa47a148308518"
+    },
+    {
+      "path": "panel_output/audit/delayed_frozen/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/delayed_frozen/protocol.json",
+      "sha256": "fcab723610d91c4363d0d1fecace8474cd98454e17cddd7b073dfaeeee6ef389"
+    },
+    {
+      "path": "panel_output/audit/delayed_frozen/reliability_trace.csv",
+      "sha256": "6fba0b67e9c802c82163e3121e77dea4ad073ba97b76a74ab4769306c7694e26"
+    },
+    {
+      "path": "panel_output/audit/delayed_frozen/summary.json",
+      "sha256": "a416cce98286bb2380020fa9477c05caff89a0e9106148f2642bb1e9c07a3b07"
+    },
+    {
+      "path": "panel_output/audit/delayed_hybrid/evaluation.csv",
+      "sha256": "83837cc49e04266b82510ed135f2871b2698156abf7662b0345c9a8ad07de92a"
+    },
+    {
+      "path": "panel_output/audit/delayed_hybrid/events.jsonl",
+      "sha256": "e3380384cfb06fca749424f5e5da9c7c325220803139815ca7ae38a84dfd334d"
+    },
+    {
+      "path": "panel_output/audit/delayed_hybrid/final_rules.json",
+      "sha256": "7d3821620e678dcc2a3ecd17f765bed89a7797d510381e67b4bc54fdafff26e4"
+    },
+    {
+      "path": "panel_output/audit/delayed_hybrid/iefs_metrics.csv",
+      "sha256": "ed97af3ede9e540a3401c7cdb64a5eba53839b09e3707e7874b296d8179d0fca"
+    },
+    {
+      "path": "panel_output/audit/delayed_hybrid/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/delayed_hybrid/protocol.json",
+      "sha256": "3a094250ef0319c1ccac360f046527f8275879cd6f08dc97ee0ebc2ca45af849"
+    },
+    {
+      "path": "panel_output/audit/delayed_hybrid/reliability_trace.csv",
+      "sha256": "a48b70669623576b583c999a977e47def221fc1c067bf292a073a8bba613a42f"
+    },
+    {
+      "path": "panel_output/audit/delayed_hybrid/summary.json",
+      "sha256": "a4fc4b154a1793d8af8352d9d93fe35dd4070d4abafa032b265ff5490983164b"
+    },
+    {
+      "path": "panel_output/audit/delayed_majority/evaluation.csv",
+      "sha256": "f77730d6faaf6530f357e53b93c04d8977a0a95fc03579dda94717c21e640922"
+    },
+    {
+      "path": "panel_output/audit/delayed_majority/events.jsonl",
+      "sha256": "5653e621f3a1754a0ee5fa324c0a0d66db49417cf41a3dc8f249125ae915cf33"
+    },
+    {
+      "path": "panel_output/audit/delayed_majority/final_rules.json",
+      "sha256": "0f995ea15561f92a422a16250f4afe39a2c60c5bf1679c843e144fc8555a6e73"
+    },
+    {
+      "path": "panel_output/audit/delayed_majority/iefs_metrics.csv",
+      "sha256": "6a2a853759ffa6328e6794f9b932cf00e343438db9e733aa2469725916e9b461"
+    },
+    {
+      "path": "panel_output/audit/delayed_majority/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/delayed_majority/protocol.json",
+      "sha256": "fcab723610d91c4363d0d1fecace8474cd98454e17cddd7b073dfaeeee6ef389"
+    },
+    {
+      "path": "panel_output/audit/delayed_majority/reliability_trace.csv",
+      "sha256": "c63b5abc24c73050e4f0eeb7ee430f9e18e76aef6e5884a8f40d94a48a675e71"
+    },
+    {
+      "path": "panel_output/audit/delayed_majority/summary.json",
+      "sha256": "7a7aae974330b75b5b5704daecec939db5d5a56aa9fd84a33194cff9dc77befe"
+    },
+    {
+      "path": "panel_output/audit/delayed_recent_reliability/evaluation.csv",
+      "sha256": "7facd84565c74d6d1d32ba94975c89e2b6c0c21237010b31cce4c0b6ac0c9f75"
+    },
+    {
+      "path": "panel_output/audit/delayed_recent_reliability/events.jsonl",
+      "sha256": "398aec49532c4ea43fc195ec268db28f05d15b236e803b4147049025b89d8a84"
+    },
+    {
+      "path": "panel_output/audit/delayed_recent_reliability/final_rules.json",
+      "sha256": "a26203c9cf380a14a7eaaaad0b9bda69ba4f4c4270543944178ebbb65764ad10"
+    },
+    {
+      "path": "panel_output/audit/delayed_recent_reliability/iefs_metrics.csv",
+      "sha256": "1f21f86417e30db5b905fc9423018d21f683937cc18cd013194a5040b31b384e"
+    },
+    {
+      "path": "panel_output/audit/delayed_recent_reliability/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/delayed_recent_reliability/protocol.json",
+      "sha256": "56b00e60ca7671751f06acdc28e32d3af8b56a8208d13ffd4f012ad0d898a95a"
+    },
+    {
+      "path": "panel_output/audit/delayed_recent_reliability/reliability_trace.csv",
+      "sha256": "18989d0252a03a926c5e240e078d0c6e9653184b919c67fc338c7be326a27862"
+    },
+    {
+      "path": "panel_output/audit/delayed_recent_reliability/summary.json",
+      "sha256": "b4ced465e545fa698f13458c59871f2ad77600dc30acd28284cbe2e61b42335c"
+    },
+    {
+      "path": "panel_output/audit/delayed_reliability/evaluation.csv",
+      "sha256": "6c4bb32ffc2b21e4a3e49f754bf789e5eb46a01f1e307fdaa391efa79608d25d"
+    },
+    {
+      "path": "panel_output/audit/delayed_reliability/events.jsonl",
+      "sha256": "3f1072881a64922f2910671590a42ec87d1e6fce2ecd5d32747f6b5cb8a784f5"
+    },
+    {
+      "path": "panel_output/audit/delayed_reliability/final_rules.json",
+      "sha256": "25680e67985ecd7839f699ba4b97de92a3904a44af273dfb127f7c31af61467d"
+    },
+    {
+      "path": "panel_output/audit/delayed_reliability/iefs_metrics.csv",
+      "sha256": "49210aae234a92046155804befbd441b1398de3e6f1e0ccb382e648b90f7f78b"
+    },
+    {
+      "path": "panel_output/audit/delayed_reliability/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/delayed_reliability/protocol.json",
+      "sha256": "1dcc927f329ae2dae05104ec25bea894bf45918abbb71c647dbb5a06c3552bc0"
+    },
+    {
+      "path": "panel_output/audit/delayed_reliability/reliability_trace.csv",
+      "sha256": "16d60312b0cf8309f6c3b98abcca8c7b05a82e0c37e59c828a2cfc9c484932cf"
+    },
+    {
+      "path": "panel_output/audit/delayed_reliability/summary.json",
+      "sha256": "785b0c2e6dda3eb7930547d5704752c6637b43c1bec95b81edb866bdae87fdf4"
+    },
+    {
+      "path": "panel_output/audit/delayed_single_A/evaluation.csv",
+      "sha256": "e93da9a64d4711805612a715964cb7a676a790367b1ee8253a2ffab401a05086"
+    },
+    {
+      "path": "panel_output/audit/delayed_single_A/events.jsonl",
+      "sha256": "acddf7dd68810c9db360424c8627b36aff0e95c709bbb3ca6cae0fc7612888f9"
+    },
+    {
+      "path": "panel_output/audit/delayed_single_A/final_rules.json",
+      "sha256": "0d3644e1e35f1ac7577ca26922d4fddc355ed5619d2270fa34d5bdbd2a3e1427"
+    },
+    {
+      "path": "panel_output/audit/delayed_single_A/iefs_metrics.csv",
+      "sha256": "5ec20c1e1b1bc62fd29f50c61f98c2bf4efb08117268a85dfcc445ce082e767b"
+    },
+    {
+      "path": "panel_output/audit/delayed_single_A/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/delayed_single_A/protocol.json",
+      "sha256": "fcab723610d91c4363d0d1fecace8474cd98454e17cddd7b073dfaeeee6ef389"
+    },
+    {
+      "path": "panel_output/audit/delayed_single_A/reliability_trace.csv",
+      "sha256": "96355c4d49eae4f63cffd913d1d9f39b07f4a5f1472a29539d816667b10bea20"
+    },
+    {
+      "path": "panel_output/audit/delayed_single_A/summary.json",
+      "sha256": "b1c7dd3444e8b482b8ad61c04d3d757471234b497dce8804d9d67120ad7da296"
+    },
+    {
+      "path": "panel_output/audit/delayed_single_B/evaluation.csv",
+      "sha256": "a83879ef311947a20eec7b280775687c8507e8be889055dc489a70fe444d170f"
+    },
+    {
+      "path": "panel_output/audit/delayed_single_B/events.jsonl",
+      "sha256": "8a563aa7a8b58a644e918fd046968716b4bae5e59be10e4d7924b27864660e83"
+    },
+    {
+      "path": "panel_output/audit/delayed_single_B/final_rules.json",
+      "sha256": "aa586e2eadba06636da5cd88372d6e75aa1cbd345d9455c213fcaf7ce8caedc9"
+    },
+    {
+      "path": "panel_output/audit/delayed_single_B/iefs_metrics.csv",
+      "sha256": "c1a68706a140d12ea4cf4336d9e4f84e1a7c503f18c29aeae6c863f0f7ca8828"
+    },
+    {
+      "path": "panel_output/audit/delayed_single_B/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/delayed_single_B/protocol.json",
+      "sha256": "fcab723610d91c4363d0d1fecace8474cd98454e17cddd7b073dfaeeee6ef389"
+    },
+    {
+      "path": "panel_output/audit/delayed_single_B/reliability_trace.csv",
+      "sha256": "c8a06e36f2f582e3a78fbc11564c1ed5fc416e1fe9e9b71ad31a37600295b584"
+    },
+    {
+      "path": "panel_output/audit/delayed_single_B/summary.json",
+      "sha256": "65088537f64bc4cb25a70dfe5eb6dc681cc3e12ee34a924c9653f3ff9c20cd87"
+    },
+    {
+      "path": "panel_output/audit/immediate_confidence/evaluation.csv",
+      "sha256": "100d0ee98aefa6a2fb6a9900681817adc2c2a360092a748df4bc131c6f026b80"
+    },
+    {
+      "path": "panel_output/audit/immediate_confidence/events.jsonl",
+      "sha256": "346013c43ec30feb8d255e2634359d4734faab741840fc0f76233dc99b560c2d"
+    },
+    {
+      "path": "panel_output/audit/immediate_confidence/final_rules.json",
+      "sha256": "1c960ae6e8be1df1952e86df56f399db3e9e039b78beb1a2c0d3e2c61d81ff88"
+    },
+    {
+      "path": "panel_output/audit/immediate_confidence/iefs_metrics.csv",
+      "sha256": "152b3f3db20deec7837c9e7bb47362ff32544fa6beb385c0a31b3173c0d297a4"
+    },
+    {
+      "path": "panel_output/audit/immediate_confidence/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/immediate_confidence/protocol.json",
+      "sha256": "e0fcc55d8a11af0ae84340997fbc6045c574a463a9187f44b0cfff206722bf7c"
+    },
+    {
+      "path": "panel_output/audit/immediate_confidence/reliability_trace.csv",
+      "sha256": "cb34a9eb96b1bea2b749a77d81b87973a4a3b6dd335ae6e616b6c4278970835a"
+    },
+    {
+      "path": "panel_output/audit/immediate_confidence/summary.json",
+      "sha256": "4a04cead53b40825f2210b942e31fd53da5cffd8b39729fe0e8325403bcdf5ee"
+    },
+    {
+      "path": "panel_output/audit/immediate_frozen/evaluation.csv",
+      "sha256": "c7aaa5e9ab6a2968df4cad5fd435e30055d9047c3c488ea4bc77ac1505a62fb0"
+    },
+    {
+      "path": "panel_output/audit/immediate_frozen/events.jsonl",
+      "sha256": "a907fed340e7c19cdc3a1d9044574fb1e5144b5e9e53381f3ee1bd9b2caf9552"
+    },
+    {
+      "path": "panel_output/audit/immediate_frozen/final_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/immediate_frozen/iefs_metrics.csv",
+      "sha256": "a461ad78c23c60a97b5e6880c6296505588e981f33ba4dd931aa47a148308518"
+    },
+    {
+      "path": "panel_output/audit/immediate_frozen/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/immediate_frozen/protocol.json",
+      "sha256": "73cb5541f898b64cd54caaba9cf7c24d0f9847ba026c4dbe7a33284e03eda99f"
+    },
+    {
+      "path": "panel_output/audit/immediate_frozen/reliability_trace.csv",
+      "sha256": "6fba0b67e9c802c82163e3121e77dea4ad073ba97b76a74ab4769306c7694e26"
+    },
+    {
+      "path": "panel_output/audit/immediate_frozen/summary.json",
+      "sha256": "a416cce98286bb2380020fa9477c05caff89a0e9106148f2642bb1e9c07a3b07"
+    },
+    {
+      "path": "panel_output/audit/immediate_hybrid/evaluation.csv",
+      "sha256": "3fcab97357ccc65d81536f3616578d9662b22b12f1114f720ee51b56ff0c94e0"
+    },
+    {
+      "path": "panel_output/audit/immediate_hybrid/events.jsonl",
+      "sha256": "275aae560f5176bc94dcf3193bb00d7dcf514e348fc3eddca6ed1a9305208a75"
+    },
+    {
+      "path": "panel_output/audit/immediate_hybrid/final_rules.json",
+      "sha256": "aa95f06119e9d74bdbed5b42ced0cbfac837246eced051eef9a715510149f05f"
+    },
+    {
+      "path": "panel_output/audit/immediate_hybrid/iefs_metrics.csv",
+      "sha256": "5186f37b37433d034c114f4239feacb4a19b7b246c0086932c174ce293ace503"
+    },
+    {
+      "path": "panel_output/audit/immediate_hybrid/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/immediate_hybrid/protocol.json",
+      "sha256": "3f0f394a13ceebb9ef697fba8120a274eda19e7efc94f97a12c96ed347f97377"
+    },
+    {
+      "path": "panel_output/audit/immediate_hybrid/reliability_trace.csv",
+      "sha256": "cb34a9eb96b1bea2b749a77d81b87973a4a3b6dd335ae6e616b6c4278970835a"
+    },
+    {
+      "path": "panel_output/audit/immediate_hybrid/summary.json",
+      "sha256": "dcdb5dd033fa3626bf2f3ce55ee8da8b1d0a09cd93223155c47eb039caa2b425"
+    },
+    {
+      "path": "panel_output/audit/immediate_majority/evaluation.csv",
+      "sha256": "aab2ecc504fafac4292381e9c3f763da86f4cab6e01fc2445a74c4056874a99f"
+    },
+    {
+      "path": "panel_output/audit/immediate_majority/events.jsonl",
+      "sha256": "07fa574a81fe98c8ab3afc7ce7dc356b465146a372f9b941285e42658cd2645c"
+    },
+    {
+      "path": "panel_output/audit/immediate_majority/final_rules.json",
+      "sha256": "df510f583c0daee99ae9691e36383209f20a4769425af017fe7b5f62bb82ccce"
+    },
+    {
+      "path": "panel_output/audit/immediate_majority/iefs_metrics.csv",
+      "sha256": "dd74fea1a3b20f0e3b7df9a5726ffd153ea4addbf144482d1edd2ca77294d386"
+    },
+    {
+      "path": "panel_output/audit/immediate_majority/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/immediate_majority/protocol.json",
+      "sha256": "73cb5541f898b64cd54caaba9cf7c24d0f9847ba026c4dbe7a33284e03eda99f"
+    },
+    {
+      "path": "panel_output/audit/immediate_majority/reliability_trace.csv",
+      "sha256": "6b10079df35b0777887aa857da3751e83c9dcaaeac79a159ec09c5d06d927bdf"
+    },
+    {
+      "path": "panel_output/audit/immediate_majority/summary.json",
+      "sha256": "e3f83ec4e3e731961523ae31027c2a0ca7b5ea560a306735f0d4e1e0324d65bf"
+    },
+    {
+      "path": "panel_output/audit/immediate_recent_reliability/evaluation.csv",
+      "sha256": "65dcce223837beeeef775df12e79fa4eb640bf8e997d306c47e531a2ae7e14d5"
+    },
+    {
+      "path": "panel_output/audit/immediate_recent_reliability/events.jsonl",
+      "sha256": "204171c94226974ad7f36cdcd4813b05a06a61cbc8d89035c99f89e58f001afa"
+    },
+    {
+      "path": "panel_output/audit/immediate_recent_reliability/final_rules.json",
+      "sha256": "cc7eff17e3c8f959aae2067ea8593ad6e4dc7ed03f038bb8612145c9aa32c553"
+    },
+    {
+      "path": "panel_output/audit/immediate_recent_reliability/iefs_metrics.csv",
+      "sha256": "dcc0de73e5fe4d2e2f108ddec40a5586757471d1d9d3f8e8ea4e50e10eda6531"
+    },
+    {
+      "path": "panel_output/audit/immediate_recent_reliability/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/immediate_recent_reliability/protocol.json",
+      "sha256": "a153a5c5eab4dc66bc336f43ceb09f0b9692ece66e8b8702a42c4f5b09108279"
+    },
+    {
+      "path": "panel_output/audit/immediate_recent_reliability/reliability_trace.csv",
+      "sha256": "d85251b663c53d0ce8f63afb320766627fa01f5c73f0631ad66851709d5c6975"
+    },
+    {
+      "path": "panel_output/audit/immediate_recent_reliability/summary.json",
+      "sha256": "3aa5be043491bb7d7940f6cec13fc4665e7f0de02746612be5bcd0a21ecef451"
+    },
+    {
+      "path": "panel_output/audit/immediate_reliability/evaluation.csv",
+      "sha256": "00a533f4a48267e3872fe288d5b2730c51b0a79dfd46c6cfc6c1585af076fa42"
+    },
+    {
+      "path": "panel_output/audit/immediate_reliability/events.jsonl",
+      "sha256": "38ea36c4ef0da58a353e0689b04a28b199e17522ab2ddd9f563ff31a6e8102ce"
+    },
+    {
+      "path": "panel_output/audit/immediate_reliability/final_rules.json",
+      "sha256": "df1ab7a212d4cb424ffaa3b3b1f4df7df24daad027cdf116626aacf6d7dcccc3"
+    },
+    {
+      "path": "panel_output/audit/immediate_reliability/iefs_metrics.csv",
+      "sha256": "0c38ef3093400d98a1ba65d1a4ab6b1757de964e0aac434872fdf643e198b01d"
+    },
+    {
+      "path": "panel_output/audit/immediate_reliability/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/immediate_reliability/protocol.json",
+      "sha256": "844e89b0d41ef3ef12f88143a31e88edd26ad568417883fa45731b9c8e9ca005"
+    },
+    {
+      "path": "panel_output/audit/immediate_reliability/reliability_trace.csv",
+      "sha256": "cb34a9eb96b1bea2b749a77d81b87973a4a3b6dd335ae6e616b6c4278970835a"
+    },
+    {
+      "path": "panel_output/audit/immediate_reliability/summary.json",
+      "sha256": "b1ab2ee8722015649078979e77c5ca8c272baef7dfd537c1d72e7cfc2ef75a68"
+    },
+    {
+      "path": "panel_output/audit/immediate_single_A/evaluation.csv",
+      "sha256": "8c232351c0f977cc3b468f9c3060b979cc8cfa9e5e519402a42e7f052ee9bf41"
+    },
+    {
+      "path": "panel_output/audit/immediate_single_A/events.jsonl",
+      "sha256": "ad5e6a7361338285ef2d69172d79cb9fd1cc28b36717c02e268103a8d8f188e5"
+    },
+    {
+      "path": "panel_output/audit/immediate_single_A/final_rules.json",
+      "sha256": "0712c8c322928c1cea429bd43355b55adab2ddd1129d4c1391e52005aea9abf9"
+    },
+    {
+      "path": "panel_output/audit/immediate_single_A/iefs_metrics.csv",
+      "sha256": "d3cf42d1728dd0910cbf79bc3c8953db2c9375d735d6fa72cc0351b05ffb2c2c"
+    },
+    {
+      "path": "panel_output/audit/immediate_single_A/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/immediate_single_A/protocol.json",
+      "sha256": "73cb5541f898b64cd54caaba9cf7c24d0f9847ba026c4dbe7a33284e03eda99f"
+    },
+    {
+      "path": "panel_output/audit/immediate_single_A/reliability_trace.csv",
+      "sha256": "f7ccb74dd3afdd53f699d9666db6f05110e4397658935b2eed0d09c993579de8"
+    },
+    {
+      "path": "panel_output/audit/immediate_single_A/summary.json",
+      "sha256": "610a13a03d9a46a3b0c59ff9e22092dc58481c4405fd78f0b5d068763e3d0cdc"
+    },
+    {
+      "path": "panel_output/audit/immediate_single_B/evaluation.csv",
+      "sha256": "e6b556d5738b3d462de88df6337e6849f7449a99dbda657e30cc93ce1f625f1e"
+    },
+    {
+      "path": "panel_output/audit/immediate_single_B/events.jsonl",
+      "sha256": "a1095d02d9eed52cab4b5f5f353f71e087f9789f0b1170df0dac4042d59ffd9c"
+    },
+    {
+      "path": "panel_output/audit/immediate_single_B/final_rules.json",
+      "sha256": "e9fab60a91c0ec7e417a0d88b310c228df2e4261879b9ed416155a45c599d0b9"
+    },
+    {
+      "path": "panel_output/audit/immediate_single_B/iefs_metrics.csv",
+      "sha256": "e7c72f8dce5ff52125088c477eb429d8ffb580f143a8eadbdeef60ef33019d61"
+    },
+    {
+      "path": "panel_output/audit/immediate_single_B/initial_rules.json",
+      "sha256": "16918a2c87fa3006c98a97762ac158c08c6dfd7228a1ac14205e6c9f62a7afd5"
+    },
+    {
+      "path": "panel_output/audit/immediate_single_B/protocol.json",
+      "sha256": "73cb5541f898b64cd54caaba9cf7c24d0f9847ba026c4dbe7a33284e03eda99f"
+    },
+    {
+      "path": "panel_output/audit/immediate_single_B/reliability_trace.csv",
+      "sha256": "ce4233c33eb89cd1125ff472badfffffcb2fd887efa1eccf50b1616db8a61c52"
+    },
+    {
+      "path": "panel_output/audit/immediate_single_B/summary.json",
+      "sha256": "b6c8e7eda62678a2cb187abaebf9e863271d517761726b6bd5da56fd93c928c8"
+    },
+    {
+      "path": "panel_output/competence_shift_accuracy.png",
+      "sha256": "bcc39424ecb67de822cd1f08f7bb60a424f449c517cfc0a02dca49410776a156"
+    },
+    {
+      "path": "panel_output/delayed_accuracy.png",
+      "sha256": "5b3a2532d0a63255d6b30a35ccf847f74cbf665a1308ab8f14b16f06e13472d1"
+    },
+    {
+      "path": "panel_output/delayed_request_timeline.png",
+      "sha256": "fb210cf39a7da875f51055f82b79c74e4e7d78a9d0a8440e1852421de93e62f3"
+    },
+    {
+      "path": "panel_output/immediate_accuracy.png",
+      "sha256": "71cc00ab6c0b80c7bad1ad778e0cd2042369f8a523b3939aee8350c4ae69e29f"
+    },
+    {
+      "path": "panel_output/knowledge_metrics.png",
+      "sha256": "9d2faaac37eccda69d25eee280898eb551f9560b5fbec92bf843502ea6affc7e"
+    },
+    {
+      "path": "panel_output/means.csv",
+      "sha256": "fa4f6f624f021073f4866fd1bb371d68fcfc6f698f58c4a26f5e25af476e2afc"
+    },
+    {
+      "path": "panel_output/protocol.json",
+      "sha256": "c047b08b60f97f17d687f34dffba815639bdb223fb2066d0e2eac66a5d4f8545"
+    },
+    {
+      "path": "panel_output/reliability_over_time.png",
+      "sha256": "80e38aeee8bb10615b5344f11738555db4d6cf0e17a26ed0256b4aeca2684612"
+    },
+    {
+      "path": "panel_output/summary.csv",
+      "sha256": "fa4251e8b9be99ac2a90a91c64bd1654c1f74f06717de8ceccdb0ce6e55fad7a"
+    },
+    {
+      "path": "panel_output/validation.json",
+      "sha256": "26552e1dd94f71c5ef24b2f7a74715fc3111407db645bc1a8d3f96e4bf5c8744"
+    },
+    {
+      "path": "docs/EXTENDING_HEFS.md",
+      "sha256": "f005dd14b6253a390c5e4c01665a4ad2036e94c5acea5314fb2cd75ca4d2e47e"
+    }
+  ]
+}

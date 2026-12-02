@@ -1,0 +1,27 @@
+{
+  "experts": [
+    "A",
+    "B",
+    "C"
+  ],
+  "aggregator": {
+    "mode": "reliability",
+    "missing_uncertainty": 0.25
+  },
+  "admission": {
+    "mode": "audited",
+    "max_uncertainty": 0.3,
+    "min_audits": 6,
+    "min_lower_score": 0.55,
+    "window": 24,
+    "z": 1.28
+  },
+  "reliability_prior": [
+    1.0,
+    1.0
+  ],
+  "reliability_window": null,
+  "max_pending": 5,
+  "record_inputs": false,
+  "time": "logical steps; inclusive deadline; arrival-order learning"
+}

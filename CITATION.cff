@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: Cite the original model papers and the exact software version; no HEFS software DOI is asserted until assigned.
+license: GPL-3.0-only
+repository-code: https://github.com/pdecampossouza/HEFS
+url: https://pdecampossouza.github.io/HEFS/
+title: Human-guided Evolving Fuzzy Systems (HEFS)
+type: software
+version: 0.1.0a3
+authors:
+- family-names: de Campos Souza
+  given-names: Paulo Vitor
+references:
+- type: conference-paper
+  title: 'EFNN-Gen: a uni-nullneuron-based evolving fuzzy neural network with generalist rules'
+  authors:
+  - family-names: de Campos Souza
+    given-names: Paulo Vitor
+  - family-names: Lughofer
+    given-names: Edwin
+  year: 2022
+  doi: 10.1109/EAIS51927.2022.9787690
+- type: article
+  title: Evolving fuzzy neural classifier that integrates uncertainty from human-expert feedback
+  authors:
+  - family-names: de Campos Souza
+    given-names: Paulo Vitor
+  - family-names: Lughofer
+    given-names: Edwin
+  year: 2023
+  doi: 10.1007/s12530-022-09455-z
+- type: article
+  title: 'EFNC-Exp: An evolving fuzzy neural classifier integrating expert rules and uncertainty'
+  authors:
+  - family-names: de Campos Souza
+    given-names: Paulo Vitor
+  - family-names: Lughofer
+    given-names: Edwin
+  year: 2023
+  doi: 10.1016/j.fss.2022.11.009

@@ -1,0 +1,73 @@
+[
+  {
+    "file": "src/hefs/models/core.py",
+    "originals": [
+      "EFNN-Gen/core.py",
+      "EFNC-U/core.py",
+      "EFNC-Exp/core.py"
+    ],
+    "original_sha256": "cfabe1a8e94e9c5f30a4bcf71683ad23969829598f55d43260346add1666beb7",
+    "transformation": "relative imports only",
+    "new_sha256": "10e9484ccc425f1168733326ab84a101a2ab32a916520353ab3149cf70297385"
+  },
+  {
+    "file": "src/hefs/models/partitioning.py",
+    "originals": [
+      "EFNN-Gen/partitioning.py",
+      "EFNC-U/partitioning.py",
+      "EFNC-Exp/partitioning.py"
+    ],
+    "original_sha256": "841c354278e2c929437e368d6b7ed21f3327139c72e067afef0e7070534ff086",
+    "transformation": "relative imports only",
+    "new_sha256": "841c354278e2c929437e368d6b7ed21f3327139c72e067afef0e7070534ff086"
+  },
+  {
+    "file": "src/hefs/models/specificity.py",
+    "originals": [
+      "EFNN-Gen/specificity.py",
+      "EFNC-U/specificity.py",
+      "EFNC-Exp/specificity.py"
+    ],
+    "original_sha256": "a1b9c3638a2431d918a5f982993aea6f25a10727e08fba525d61a8ee9d309cd6",
+    "transformation": "relative imports only",
+    "new_sha256": "a1b9c3638a2431d918a5f982993aea6f25a10727e08fba525d61a8ee9d309cd6"
+  },
+  {
+    "file": "src/hefs/models/weighted_soda.py",
+    "originals": [
+      "EFNN-Gen/weighted_soda.py",
+      "EFNC-U/weighted_soda.py",
+      "EFNC-Exp/weighted_soda.py"
+    ],
+    "original_sha256": "7edda92125aa0caf6aefe6d308cd7ba0afe9a9e02f56447e8f3c09773bd0e5e5",
+    "transformation": "relative imports only",
+    "new_sha256": "7edda92125aa0caf6aefe6d308cd7ba0afe9a9e02f56447e8f3c09773bd0e5e5"
+  },
+  {
+    "file": "src/hefs/models/efnn_gen.py",
+    "originals": [
+      "EFNN-Gen/efnn_gen.py"
+    ],
+    "original_sha256": "58ef140dbe9f299255dee843bb165c2100aaf04033af8fe4dd042cfeb4408796",
+    "transformation": "relative imports only",
+    "new_sha256": "79afa31ab832012a2084e7dfa8a52e2707e1f6ead594efc57e69dea2b89689d5"
+  },
+  {
+    "file": "src/hefs/models/efnc_u.py",
+    "originals": [
+      "EFNC-U/efnc_u.py"
+    ],
+    "original_sha256": "cf939d6500fb9417977af0d0f1e50cd32a9c2c4a6dfaeb97dbbb2af5c84bdf7d",
+    "transformation": "relative imports only",
+    "new_sha256": "60f883aa9deeebaf4924fd0234fb9bdd0dedb97703c22715a7a905b6975e5fae"
+  },
+  {
+    "file": "src/hefs/models/efnc_exp.py",
+    "originals": [
+      "EFNC-Exp/efnc_exp.py"
+    ],
+    "original_sha256": "80433eacc4028d76e6325196be59f19ebbf1afaf5a5cf21bad8c45c1511418b4",
+    "transformation": "relative imports only",
+    "new_sha256": "d2e81283be26ad8689c0e17b5e4624efa826fb819696d64e68528054746826c9"
+  }
+]

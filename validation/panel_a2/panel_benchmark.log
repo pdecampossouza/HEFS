@@ -1,0 +1,134 @@
+PASS immediate         seed=42 frozen               BA=0.9532 requests=0 updates=0 audits=0
+PASS immediate         seed=42 single_A             BA=0.9398 requests=240 updates=229 audits=0
+PASS immediate         seed=42 single_B             BA=0.5757 requests=240 updates=234 audits=0
+PASS immediate         seed=42 majority             BA=0.9268 requests=240 updates=76 audits=24
+PASS immediate         seed=42 confidence           BA=0.7919 requests=240 updates=80 audits=24
+PASS immediate         seed=42 reliability          BA=0.9488 requests=240 updates=80 audits=24
+PASS immediate         seed=42 recent_reliability   BA=0.9283 requests=240 updates=77 audits=24
+PASS immediate         seed=42 hybrid               BA=0.8005 requests=240 updates=80 audits=24
+PASS immediate         seed= 0 frozen               BA=0.7896 requests=0 updates=0 audits=0
+PASS immediate         seed= 0 single_A             BA=0.8320 requests=240 updates=230 audits=0
+PASS immediate         seed= 0 single_B             BA=0.5946 requests=240 updates=234 audits=0
+PASS immediate         seed= 0 majority             BA=0.8731 requests=240 updates=76 audits=24
+PASS immediate         seed= 0 confidence           BA=0.8354 requests=240 updates=80 audits=24
+PASS immediate         seed= 0 reliability          BA=0.9222 requests=240 updates=79 audits=24
+PASS immediate         seed= 0 recent_reliability   BA=0.9222 requests=240 updates=79 audits=24
+PASS immediate         seed= 0 hybrid               BA=0.9215 requests=240 updates=80 audits=24
+PASS immediate         seed= 1 frozen               BA=0.9041 requests=0 updates=0 audits=0
+PASS immediate         seed= 1 single_A             BA=0.9004 requests=240 updates=227 audits=0
+PASS immediate         seed= 1 single_B             BA=0.5201 requests=240 updates=237 audits=0
+PASS immediate         seed= 1 majority             BA=0.8056 requests=240 updates=72 audits=24
+PASS immediate         seed= 1 confidence           BA=0.6437 requests=240 updates=80 audits=24
+PASS immediate         seed= 1 reliability          BA=0.8344 requests=240 updates=80 audits=24
+PASS immediate         seed= 1 recent_reliability   BA=0.8215 requests=240 updates=79 audits=24
+PASS immediate         seed= 1 hybrid               BA=0.6976 requests=240 updates=80 audits=24
+PASS immediate         seed= 7 frozen               BA=0.9310 requests=0 updates=0 audits=0
+PASS immediate         seed= 7 single_A             BA=0.9335 requests=240 updates=223 audits=0
+PASS immediate         seed= 7 single_B             BA=0.5831 requests=240 updates=235 audits=0
+PASS immediate         seed= 7 majority             BA=0.7976 requests=240 updates=74 audits=24
+PASS immediate         seed= 7 confidence           BA=0.7426 requests=240 updates=80 audits=24
+PASS immediate         seed= 7 reliability          BA=0.8387 requests=240 updates=80 audits=24
+PASS immediate         seed= 7 recent_reliability   BA=0.7934 requests=240 updates=80 audits=24
+PASS immediate         seed= 7 hybrid               BA=0.7773 requests=240 updates=80 audits=24
+PASS immediate         seed=19 frozen               BA=0.9224 requests=0 updates=0 audits=0
+PASS immediate         seed=19 single_A             BA=0.9071 requests=240 updates=226 audits=0
+PASS immediate         seed=19 single_B             BA=0.5482 requests=240 updates=227 audits=0
+PASS immediate         seed=19 majority             BA=0.8629 requests=240 updates=71 audits=24
+PASS immediate         seed=19 confidence           BA=0.7678 requests=240 updates=80 audits=24
+PASS immediate         seed=19 reliability          BA=0.9030 requests=240 updates=78 audits=24
+PASS immediate         seed=19 recent_reliability   BA=0.8894 requests=240 updates=78 audits=24
+PASS immediate         seed=19 hybrid               BA=0.7812 requests=240 updates=80 audits=24
+PASS delayed           seed=42 frozen               BA=0.9532 requests=0 updates=0 audits=0
+PASS delayed           seed=42 single_A             BA=0.9398 requests=240 updates=229 audits=0
+PASS delayed           seed=42 single_B             BA=0.5753 requests=240 updates=234 audits=0
+PASS delayed           seed=42 majority             BA=0.9029 requests=240 updates=70 audits=24
+PASS delayed           seed=42 confidence           BA=0.7950 requests=240 updates=80 audits=24
+PASS delayed           seed=42 reliability          BA=0.9217 requests=240 updates=76 audits=24
+PASS delayed           seed=42 recent_reliability   BA=0.8886 requests=240 updates=75 audits=24
+PASS delayed           seed=42 hybrid               BA=0.7813 requests=240 updates=80 audits=24
+PASS delayed           seed= 0 frozen               BA=0.7896 requests=0 updates=0 audits=0
+PASS delayed           seed= 0 single_A             BA=0.8192 requests=240 updates=230 audits=0
+PASS delayed           seed= 0 single_B             BA=0.5572 requests=240 updates=234 audits=0
+PASS delayed           seed= 0 majority             BA=0.8741 requests=240 updates=67 audits=24
+PASS delayed           seed= 0 confidence           BA=0.7239 requests=240 updates=80 audits=24
+PASS delayed           seed= 0 reliability          BA=0.9172 requests=240 updates=79 audits=24
+PASS delayed           seed= 0 recent_reliability   BA=0.9320 requests=240 updates=77 audits=24
+PASS delayed           seed= 0 hybrid               BA=0.8556 requests=240 updates=80 audits=24
+PASS delayed           seed= 1 frozen               BA=0.9041 requests=0 updates=0 audits=0
+PASS delayed           seed= 1 single_A             BA=0.9073 requests=240 updates=227 audits=0
+PASS delayed           seed= 1 single_B             BA=0.5509 requests=240 updates=237 audits=0
+PASS delayed           seed= 1 majority             BA=0.7839 requests=240 updates=59 audits=24
+PASS delayed           seed= 1 confidence           BA=0.6266 requests=240 updates=80 audits=24
+PASS delayed           seed= 1 reliability          BA=0.8443 requests=240 updates=79 audits=24
+PASS delayed           seed= 1 recent_reliability   BA=0.8512 requests=240 updates=79 audits=24
+PASS delayed           seed= 1 hybrid               BA=0.6462 requests=240 updates=80 audits=24
+PASS delayed           seed= 7 frozen               BA=0.9310 requests=0 updates=0 audits=0
+PASS delayed           seed= 7 single_A             BA=0.9300 requests=240 updates=223 audits=0
+PASS delayed           seed= 7 single_B             BA=0.5708 requests=240 updates=235 audits=0
+PASS delayed           seed= 7 majority             BA=0.7223 requests=240 updates=63 audits=24
+PASS delayed           seed= 7 confidence           BA=0.7261 requests=240 updates=80 audits=24
+PASS delayed           seed= 7 reliability          BA=0.8069 requests=240 updates=78 audits=24
+PASS delayed           seed= 7 recent_reliability   BA=0.7951 requests=240 updates=78 audits=24
+PASS delayed           seed= 7 hybrid               BA=0.7926 requests=240 updates=80 audits=24
+PASS delayed           seed=19 frozen               BA=0.9224 requests=0 updates=0 audits=0
+PASS delayed           seed=19 single_A             BA=0.9135 requests=240 updates=226 audits=0
+PASS delayed           seed=19 single_B             BA=0.5316 requests=240 updates=227 audits=0
+PASS delayed           seed=19 majority             BA=0.8086 requests=240 updates=61 audits=24
+PASS delayed           seed=19 confidence           BA=0.7917 requests=240 updates=80 audits=24
+PASS delayed           seed=19 reliability          BA=0.8655 requests=240 updates=76 audits=24
+PASS delayed           seed=19 recent_reliability   BA=0.8436 requests=240 updates=76 audits=24
+PASS delayed           seed=19 hybrid               BA=0.7736 requests=240 updates=80 audits=24
+PASS competence_shift  seed=42 frozen               BA=0.9532 requests=0 updates=0 audits=0
+PASS competence_shift  seed=42 single_A             BA=0.9229 requests=240 updates=229 audits=0
+PASS competence_shift  seed=42 single_B             BA=0.5753 requests=240 updates=234 audits=0
+PASS competence_shift  seed=42 majority             BA=0.9170 requests=240 updates=65 audits=24
+PASS competence_shift  seed=42 confidence           BA=0.7528 requests=240 updates=80 audits=24
+PASS competence_shift  seed=42 reliability          BA=0.8898 requests=240 updates=74 audits=24
+PASS competence_shift  seed=42 recent_reliability   BA=0.8256 requests=240 updates=75 audits=24
+PASS competence_shift  seed=42 hybrid               BA=0.7449 requests=240 updates=80 audits=24
+PASS competence_shift  seed= 0 frozen               BA=0.7896 requests=0 updates=0 audits=0
+PASS competence_shift  seed= 0 single_A             BA=0.8229 requests=240 updates=230 audits=0
+PASS competence_shift  seed= 0 single_B             BA=0.5572 requests=240 updates=234 audits=0
+PASS competence_shift  seed= 0 majority             BA=0.8451 requests=240 updates=62 audits=24
+PASS competence_shift  seed= 0 confidence           BA=0.7337 requests=240 updates=80 audits=24
+PASS competence_shift  seed= 0 reliability          BA=0.9199 requests=240 updates=79 audits=24
+PASS competence_shift  seed= 0 recent_reliability   BA=0.8805 requests=240 updates=75 audits=24
+PASS competence_shift  seed= 0 hybrid               BA=0.8266 requests=240 updates=80 audits=24
+PASS competence_shift  seed= 1 frozen               BA=0.9041 requests=0 updates=0 audits=0
+PASS competence_shift  seed= 1 single_A             BA=0.8933 requests=240 updates=227 audits=0
+PASS competence_shift  seed= 1 single_B             BA=0.5509 requests=240 updates=237 audits=0
+PASS competence_shift  seed= 1 majority             BA=0.7070 requests=240 updates=58 audits=24
+PASS competence_shift  seed= 1 confidence           BA=0.5824 requests=240 updates=80 audits=24
+PASS competence_shift  seed= 1 reliability          BA=0.7907 requests=240 updates=79 audits=24
+PASS competence_shift  seed= 1 recent_reliability   BA=0.7786 requests=240 updates=76 audits=24
+PASS competence_shift  seed= 1 hybrid               BA=0.6013 requests=240 updates=80 audits=24
+PASS competence_shift  seed= 7 frozen               BA=0.9310 requests=0 updates=0 audits=0
+PASS competence_shift  seed= 7 single_A             BA=0.9166 requests=240 updates=223 audits=0
+PASS competence_shift  seed= 7 single_B             BA=0.5708 requests=240 updates=235 audits=0
+PASS competence_shift  seed= 7 majority             BA=0.7385 requests=240 updates=58 audits=24
+PASS competence_shift  seed= 7 confidence           BA=0.5962 requests=240 updates=80 audits=24
+PASS competence_shift  seed= 7 reliability          BA=0.7820 requests=240 updates=78 audits=24
+PASS competence_shift  seed= 7 recent_reliability   BA=0.7597 requests=240 updates=74 audits=24
+PASS competence_shift  seed= 7 hybrid               BA=0.7009 requests=240 updates=80 audits=24
+PASS competence_shift  seed=19 frozen               BA=0.9224 requests=0 updates=0 audits=0
+PASS competence_shift  seed=19 single_A             BA=0.9135 requests=240 updates=226 audits=0
+PASS competence_shift  seed=19 single_B             BA=0.5316 requests=240 updates=227 audits=0
+PASS competence_shift  seed=19 majority             BA=0.8308 requests=240 updates=57 audits=24
+PASS competence_shift  seed=19 confidence           BA=0.7583 requests=240 updates=80 audits=24
+PASS competence_shift  seed=19 reliability          BA=0.8862 requests=240 updates=76 audits=24
+PASS competence_shift  seed=19 recent_reliability   BA=0.8716 requests=240 updates=73 audits=24
+PASS competence_shift  seed=19 hybrid               BA=0.7847 requests=240 updates=80 audits=24
+{
+  "status": "PASS",
+  "runs": 120,
+  "online_predictions": 36000,
+  "requests": 25200,
+  "model_updates": 12617,
+  "reference_audits": 1800,
+  "timeouts": 1480,
+  "paired_trace_groups": 15,
+  "paired_strategies_per_group": 5,
+  "native_explanation_max_error": 5.10702591327572e-15,
+  "iefs_fidelity_comparisons": 21600,
+  "iefs_fidelity_max_error": 6.8833827526759706e-15
+}

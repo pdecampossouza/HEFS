@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "runs": 45,
+  "online_predictions": 13500,
+  "max_explanation_error": 3.552713678800501e-15,
+  "protected_state_violations": 0,
+  "protected_state_checks": 4500,
+  "scope": "synthetic descriptive; no cross-scenario ranking"
+}

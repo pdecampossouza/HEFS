@@ -1,0 +1,154 @@
+{
+  "hefs": "0.1.0a2",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "iefs": "0.3.0a2",
+  "warmup": 100,
+  "horizon": 300,
+  "seeds": [
+    42,
+    0,
+    1,
+    7,
+    19
+  ],
+  "scenarios": [
+    "immediate",
+    "delayed",
+    "competence_shift"
+  ],
+  "strategies": [
+    "frozen",
+    "single_A",
+    "single_B",
+    "majority",
+    "confidence",
+    "reliability",
+    "recent_reliability",
+    "hybrid"
+  ],
+  "budget_fraction": 0.8,
+  "audit_fraction": 0.3,
+  "scope": "synthetic descriptive; fixed ex ante parameters; not human validation",
+  "profiles": {
+    "immediate": [
+      {
+        "annotator_id": "A",
+        "accuracy": 0.92,
+        "uncertainty_correct": 0.32,
+        "uncertainty_incorrect": 0.4,
+        "abstention_rate": 0.05,
+        "min_delay": 0,
+        "max_delay": 0,
+        "cost_seconds": 7.0,
+        "accuracy_schedule": []
+      },
+      {
+        "annotator_id": "B",
+        "accuracy": 0.62,
+        "uncertainty_correct": 0.01,
+        "uncertainty_incorrect": 0.02,
+        "abstention_rate": 0.03,
+        "min_delay": 0,
+        "max_delay": 0,
+        "cost_seconds": 5.0,
+        "accuracy_schedule": []
+      },
+      {
+        "annotator_id": "C",
+        "accuracy": 0.85,
+        "uncertainty_correct": 0.25,
+        "uncertainty_incorrect": 0.33,
+        "abstention_rate": 0.1,
+        "min_delay": 0,
+        "max_delay": 0,
+        "cost_seconds": 9.0,
+        "accuracy_schedule": []
+      }
+    ],
+    "delayed": [
+      {
+        "annotator_id": "A",
+        "accuracy": 0.92,
+        "uncertainty_correct": 0.32,
+        "uncertainty_incorrect": 0.4,
+        "abstention_rate": 0.05,
+        "min_delay": 0,
+        "max_delay": 3,
+        "cost_seconds": 7.0,
+        "accuracy_schedule": []
+      },
+      {
+        "annotator_id": "B",
+        "accuracy": 0.62,
+        "uncertainty_correct": 0.01,
+        "uncertainty_incorrect": 0.02,
+        "abstention_rate": 0.03,
+        "min_delay": 0,
+        "max_delay": 2,
+        "cost_seconds": 5.0,
+        "accuracy_schedule": []
+      },
+      {
+        "annotator_id": "C",
+        "accuracy": 0.85,
+        "uncertainty_correct": 0.25,
+        "uncertainty_incorrect": 0.33,
+        "abstention_rate": 0.1,
+        "min_delay": 1,
+        "max_delay": 5,
+        "cost_seconds": 9.0,
+        "accuracy_schedule": []
+      }
+    ],
+    "competence_shift": [
+      {
+        "annotator_id": "A",
+        "accuracy": 0.92,
+        "uncertainty_correct": 0.32,
+        "uncertainty_incorrect": 0.4,
+        "abstention_rate": 0.05,
+        "min_delay": 0,
+        "max_delay": 3,
+        "cost_seconds": 7.0,
+        "accuracy_schedule": [
+          [
+            150,
+            0.55
+          ]
+        ]
+      },
+      {
+        "annotator_id": "B",
+        "accuracy": 0.62,
+        "uncertainty_correct": 0.01,
+        "uncertainty_incorrect": 0.02,
+        "abstention_rate": 0.03,
+        "min_delay": 0,
+        "max_delay": 2,
+        "cost_seconds": 5.0,
+        "accuracy_schedule": []
+      },
+      {
+        "annotator_id": "C",
+        "accuracy": 0.85,
+        "uncertainty_correct": 0.25,
+        "uncertainty_incorrect": 0.33,
+        "abstention_rate": 0.1,
+        "min_delay": 1,
+        "max_delay": 5,
+        "cost_seconds": 9.0,
+        "accuracy_schedule": [
+          [
+            150,
+            0.95
+          ]
+        ]
+      }
+    ]
+  },
+  "reference_release": "observation+deadline+2; only preselected panel observations; audit never trains model",
+  "event_order": "advance/expire, deliver queued responses, release audits, predict, issue new requests, deliver immediate responses",
+  "comparisons": "all five panel strategies share traces and total annotation/reference quotas; single expert controls share annotation slots only"
+}

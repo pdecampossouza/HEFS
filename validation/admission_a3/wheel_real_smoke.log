@@ -1,0 +1,26 @@
+PASS digits_3_8      reliable          seed=42 always       BA=0.9489 updates=64/64 wrong=1
+PASS digits_3_8      reliable          seed=42 never        BA=0.9629 updates=0/64 wrong=0
+PASS digits_3_8      reliable          seed=42 uncertainty  BA=0.9257 updates=51/64 wrong=0
+PASS digits_3_8      reliable          seed=42 audited      BA=0.9304 updates=54/64 wrong=1
+PASS digits_3_8      reliable          seed=42 conditional  BA=0.8980 updates=47/64 wrong=0
+PASS wisconsin       reliable          seed=42 always       BA=0.6958 updates=100/100 wrong=2
+PASS wisconsin       reliable          seed=42 never        BA=0.8918 updates=0/100 wrong=0
+PASS wisconsin       reliable          seed=42 uncertainty  BA=0.7504 updates=87/100 wrong=0
+PASS wisconsin       reliable          seed=42 audited      BA=0.8200 updates=87/100 wrong=2
+PASS wisconsin       reliable          seed=42 conditional  BA=0.8741 updates=72/100 wrong=0
+{
+  "status": "PASS",
+  "runs": 10,
+  "paired_groups": 2,
+  "policies_per_group": 5,
+  "online_predictions": 2785,
+  "requests": 2490,
+  "reference_audits": 415,
+  "resolved_proposals": 820,
+  "native_updates": 562,
+  "rejected_proposals": 258,
+  "wrong_updates": 6,
+  "max_native_explanation_error": 7.771561172376096e-16,
+  "iefs_fidelity_comparisons": 480,
+  "iefs_fidelity_max_error": 8.881784197001252e-16
+}

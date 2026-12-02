@@ -1,0 +1,341 @@
+{
+  "source_archive_sha256": "3592bd079916f811c111a14f63900a6267c69d20d1e396e9c6d6638e0472acae",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "scenarios": 33,
+  "predictions": 5280,
+  "post_update_states": 5280,
+  "initial_states": 33,
+  "max_abs_score_error": 0.0,
+  "rows": [
+    {
+      "model": "gen",
+      "variant": "eta=0",
+      "seed": 42,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "gen",
+      "variant": "eta=1",
+      "seed": 42,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "gen",
+      "variant": "eta=2",
+      "seed": 42,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "gen",
+      "variant": "eta=4",
+      "seed": 42,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "gen",
+      "variant": "eta=0",
+      "seed": 0,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "gen",
+      "variant": "eta=1",
+      "seed": 0,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "gen",
+      "variant": "eta=2",
+      "seed": 0,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "gen",
+      "variant": "eta=4",
+      "seed": 0,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "gen",
+      "variant": "eta=0",
+      "seed": 1,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "gen",
+      "variant": "eta=1",
+      "seed": 1,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "gen",
+      "variant": "eta=2",
+      "seed": 1,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "gen",
+      "variant": "eta=4",
+      "seed": 1,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "u",
+      "variant": "Blind labels",
+      "seed": 42,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "u",
+      "variant": "EFNC-U",
+      "seed": 42,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "u",
+      "variant": "Clean labels (reference)",
+      "seed": 42,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "u",
+      "variant": "Blind labels",
+      "seed": 0,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "u",
+      "variant": "EFNC-U",
+      "seed": 0,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "u",
+      "variant": "Clean labels (reference)",
+      "seed": 0,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "u",
+      "variant": "Blind labels",
+      "seed": 1,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "u",
+      "variant": "EFNC-U",
+      "seed": 1,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "u",
+      "variant": "Clean labels (reference)",
+      "seed": 1,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "exp",
+      "variant": "No expert / blind",
+      "seed": 42,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "exp",
+      "variant": "Uncertainty only",
+      "seed": 42,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "exp",
+      "variant": "Expert + uncertainty",
+      "seed": 42,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "exp",
+      "variant": "Expert / blind",
+      "seed": 42,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "exp",
+      "variant": "No expert / blind",
+      "seed": 0,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "exp",
+      "variant": "Uncertainty only",
+      "seed": 0,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "exp",
+      "variant": "Expert + uncertainty",
+      "seed": 0,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "exp",
+      "variant": "Expert / blind",
+      "seed": 0,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "exp",
+      "variant": "No expert / blind",
+      "seed": 1,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "exp",
+      "variant": "Uncertainty only",
+      "seed": 1,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "exp",
+      "variant": "Expert + uncertainty",
+      "seed": 1,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    },
+    {
+      "model": "exp",
+      "variant": "Expert / blind",
+      "seed": 1,
+      "bootstrap": 60,
+      "predictions": 160,
+      "post_update_states": 160,
+      "max_abs_score_error": 0.0,
+      "exact_match": true
+    }
+  ]
+}

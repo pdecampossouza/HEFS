@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "runs": 90,
+  "paired_groups": 18,
+  "policies_per_group": 5,
+  "online_predictions": 36720,
+  "requests": 32940,
+  "reference_audits": 5490,
+  "resolved_proposals": 10890,
+  "native_updates": 6714,
+  "rejected_proposals": 4176,
+  "wrong_updates": 629,
+  "max_native_explanation_error": 3.3306690738754696e-15,
+  "iefs_fidelity_comparisons": 4320,
+  "iefs_fidelity_max_error": 3.552713678800501e-15
+}

@@ -1,0 +1,34 @@
+PASS gen 42 eta=0
+PASS gen 42 eta=1
+PASS gen 42 eta=2
+PASS gen 42 eta=4
+PASS gen 0 eta=0
+PASS gen 0 eta=1
+PASS gen 0 eta=2
+PASS gen 0 eta=4
+PASS gen 1 eta=0
+PASS gen 1 eta=1
+PASS gen 1 eta=2
+PASS gen 1 eta=4
+PASS u 42 Blind labels
+PASS u 42 EFNC-U
+PASS u 42 Clean labels (reference)
+PASS u 0 Blind labels
+PASS u 0 EFNC-U
+PASS u 0 Clean labels (reference)
+PASS u 1 Blind labels
+PASS u 1 EFNC-U
+PASS u 1 Clean labels (reference)
+PASS exp 42 No expert / blind
+PASS exp 42 Uncertainty only
+PASS exp 42 Expert + uncertainty
+PASS exp 42 Expert / blind
+PASS exp 0 No expert / blind
+PASS exp 0 Uncertainty only
+PASS exp 0 Expert + uncertainty
+PASS exp 0 Expert / blind
+PASS exp 1 No expert / blind
+PASS exp 1 Uncertainty only
+PASS exp 1 Expert + uncertainty
+PASS exp 1 Expert / blind
+PASS: 33 paired runs, 5280 exact prediction/score and state comparisons

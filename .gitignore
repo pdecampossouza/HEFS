@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+results_run*/
+logs/
+
+panel_results_run*/
+
+real_results_run*/
+
+# Generated documentation
+site/
+.venv-docs/

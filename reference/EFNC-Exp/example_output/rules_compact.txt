@@ -1,0 +1,11 @@
+R0001 [data] IF Sensor A is Gaussian(c=0.731, sigma=0.089, impact=1.000) AND Sensor B is Gaussian(c=0.745, sigma=0.088, impact=0.209) THEN signed coefficient=+0.5668; support=177; mean annotation uncertainty=None; specificity=0.6626
+
+R0034 [data] IF Sensor A is Gaussian(c=0.794, sigma=0.075, impact=1.000) OR Sensor B is Gaussian(c=0.179, sigma=0.061, impact=0.209) THEN signed coefficient=+0.2819; support=180; mean annotation uncertainty=None; specificity=0.6817
+
+R0019 [data] IF Sensor A is Gaussian(c=0.308, sigma=0.081, impact=1.000) AND Sensor B is Gaussian(c=0.329, sigma=0.096, impact=0.209) THEN signed coefficient=-0.3923; support=204; mean annotation uncertainty=None; specificity=0.7231
+
+R0015 [data] IF Sensor A is Gaussian(c=0.295, sigma=0.096, impact=1.000) AND Sensor B is Gaussian(c=0.325, sigma=0.086, impact=0.209) THEN signed coefficient=-0.6499; support=132; mean annotation uncertainty=None; specificity=0.7676
+
+R0062 [data] IF Sensor A is Gaussian(c=0.073, sigma=0.051, impact=1.000) OR Sensor B is Gaussian(c=0.095, sigma=0.153, impact=0.209) THEN signed coefficient=-1.1576; support=7; mean annotation uncertainty=None; specificity=0.6938
+
+E001 [expert] IF Sensor A is Gaussian(c=0.800, sigma=0.130, impact=1.000) AND Sensor B is Gaussian(c=0.180, sigma=0.130, impact=1.000) THEN signed coefficient=+1.0000; support=0; mean annotation uncertainty=None; specificity=0.5604

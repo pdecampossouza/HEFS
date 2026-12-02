@@ -1,0 +1,54 @@
+PASS native gen 42 eta=0 BA 0.9642 queries 300
+PASS native gen 42 eta=1 BA 0.9642 queries 300
+PASS native gen 42 eta=2 BA 0.9642 queries 300
+PASS native gen 42 eta=4 BA 0.9642 queries 300
+PASS native u 42 Blind labels BA 0.8045 queries 300
+PASS native u 42 EFNC-U BA 0.8513 queries 300
+PASS native u 42 Clean labels (reference) BA 0.9008 queries 300
+PASS native exp 42 No expert / blind BA 0.9465 queries 300
+PASS native exp 42 Uncertainty only BA 0.9504 queries 300
+PASS native exp 42 Expert + uncertainty BA 0.9661 queries 300
+PASS native exp 42 Expert / blind BA 0.9524 queries 300
+PASS budget u 42 Full labels BA 0.8513 queries 300
+PASS budget u 42 No online labels BA 0.9532 queries 0
+PASS budget u 42 Random fixed quota BA 0.8206 queries 120
+PASS budget u 42 Score margin (cap) BA 0.926 queries 15
+PASS native gen 0 eta=0 BA 0.962 queries 300
+PASS native gen 0 eta=1 BA 0.962 queries 300
+PASS native gen 0 eta=2 BA 0.962 queries 300
+PASS native gen 0 eta=4 BA 0.9657 queries 300
+PASS native u 0 Blind labels BA 0.8064 queries 300
+PASS native u 0 EFNC-U BA 0.832 queries 300
+PASS native u 0 Clean labels (reference) BA 0.8919 queries 300
+PASS native exp 0 No expert / blind BA 0.9579 queries 300
+PASS native exp 0 Uncertainty only BA 0.9559 queries 300
+PASS native exp 0 Expert + uncertainty BA 0.9529 queries 300
+PASS native exp 0 Expert / blind BA 0.9327 queries 300
+PASS budget u 0 Full labels BA 0.832 queries 300
+PASS budget u 0 No online labels BA 0.7896 queries 0
+PASS budget u 0 Random fixed quota BA 0.8269 queries 120
+PASS budget u 0 Score margin (cap) BA 0.867 queries 24
+PASS native gen 1 eta=0 BA 0.9494 queries 300
+PASS native gen 1 eta=1 BA 0.9494 queries 300
+PASS native gen 1 eta=2 BA 0.9494 queries 300
+PASS native gen 1 eta=4 BA 0.9459 queries 300
+PASS native u 1 Blind labels BA 0.7033 queries 300
+PASS native u 1 EFNC-U BA 0.8023 queries 300
+PASS native u 1 Clean labels (reference) BA 0.8923 queries 300
+PASS native exp 1 No expert / blind BA 0.9768 queries 300
+PASS native exp 1 Uncertainty only BA 0.9535 queries 300
+PASS native exp 1 Expert + uncertainty BA 0.9496 queries 300
+PASS native exp 1 Expert / blind BA 0.9666 queries 300
+PASS budget u 1 Full labels BA 0.8023 queries 300
+PASS budget u 1 No online labels BA 0.9041 queries 0
+PASS budget u 1 Random fixed quota BA 0.7632 queries 120
+PASS budget u 1 Score margin (cap) BA 0.8979 queries 13
+{
+  "status": "PASS",
+  "runs": 45,
+  "online_predictions": 13500,
+  "max_explanation_error": 3.552713678800501e-15,
+  "protected_state_violations": 0,
+  "protected_state_checks": 4500,
+  "scope": "synthetic descriptive; no cross-scenario ranking"
+}

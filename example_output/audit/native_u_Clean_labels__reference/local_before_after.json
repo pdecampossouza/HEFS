@@ -1,0 +1,227 @@
+{
+  "observation_id": 10,
+  "x": [
+    0.2331761358701773,
+    0.23251951625099718,
+    0.758717487168352
+  ],
+  "truth": 0,
+  "observed": 0,
+  "pre_update": {
+    "prediction": 0,
+    "score": -0.8419194083912078,
+    "bias": 1.2697106589805358,
+    "rules": [
+      {
+        "id": "R0001",
+        "source": "data",
+        "activation": 0.006894805553635984,
+        "coefficient": 1.6044203544939095,
+        "contribution": 0.011062166370531222
+      },
+      {
+        "id": "R0002",
+        "source": "data",
+        "activation": 0.9482941846128906,
+        "coefficient": -0.5558727148432504,
+        "contribution": -0.527130862870834
+      },
+      {
+        "id": "R0003",
+        "source": "data",
+        "activation": 0.07800643031223697,
+        "coefficient": -0.707209308780525,
+        "contribution": -0.0551668736615533
+      },
+      {
+        "id": "R0004",
+        "source": "data",
+        "activation": 0.9851388180790037,
+        "coefficient": -0.9597608613879207,
+        "contribution": -0.9454976806261828
+      },
+      {
+        "id": "R0005",
+        "source": "data",
+        "activation": 0.43289451215429636,
+        "coefficient": -0.9367692520709511,
+        "contribution": -0.40552226837639943
+      },
+      {
+        "id": "R0006",
+        "source": "data",
+        "activation": 0.46265209678093067,
+        "coefficient": 0.037657123997824234,
+        "contribution": 0.017422147376332884
+      },
+      {
+        "id": "R0007",
+        "source": "data",
+        "activation": 0.9990796639639682,
+        "coefficient": -0.3624998971131933,
+        "contribution": -0.3621662753948222
+      },
+      {
+        "id": "R0008",
+        "source": "data",
+        "activation": 0.6691400592521997,
+        "coefficient": 0.40545447897159725,
+        "contribution": 0.2713058340831243
+      },
+      {
+        "id": "R0009",
+        "source": "data",
+        "activation": 0.878619930382752,
+        "coefficient": -0.6273492861093755,
+        "contribution": -0.5512015860870886
+      },
+      {
+        "id": "R0010",
+        "source": "data",
+        "activation": 0.019843145533423145,
+        "coefficient": -0.3951352149018707,
+        "contribution": -0.007840725574678251
+      },
+      {
+        "id": "R0011",
+        "source": "data",
+        "activation": 0.03045753316032779,
+        "coefficient": -0.29401343046613954,
+        "contribution": -0.008954923808004174
+      },
+      {
+        "id": "R0012",
+        "source": "data",
+        "activation": 0.23584372205287285,
+        "coefficient": -0.929366631716867,
+        "contribution": -0.2191852855758474
+      },
+      {
+        "id": "R0013",
+        "source": "data",
+        "activation": 0.7187203494961337,
+        "coefficient": 0.6768821015891823,
+        "contribution": 0.48648894062185455
+      },
+      {
+        "id": "R0014",
+        "source": "data",
+        "activation": 0.47923570571454144,
+        "coefficient": 0.3855249597405303,
+        "contribution": 0.18475732615182322
+      }
+    ]
+  },
+  "post_update": {
+    "prediction": 0,
+    "score": -0.9998496428467509,
+    "bias": 1.2707627465621374,
+    "rules": [
+      {
+        "id": "R0001",
+        "source": "data",
+        "activation": 0.006865763257992821,
+        "coefficient": 1.6011428884511287,
+        "contribution": 0.010993068014324257
+      },
+      {
+        "id": "R0002",
+        "source": "data",
+        "activation": 0.9484497968740784,
+        "coefficient": -0.5455867131395639,
+        "contribution": -0.5174616072544154
+      },
+      {
+        "id": "R0003",
+        "source": "data",
+        "activation": 0.07797923339554767,
+        "coefficient": -0.7018436614733332,
+        "contribution": -0.0547292306852148
+      },
+      {
+        "id": "R0004",
+        "source": "data",
+        "activation": 0.985162842935294,
+        "coefficient": -0.9438224710827613,
+        "contribution": -0.9298188288381074
+      },
+      {
+        "id": "R0005",
+        "source": "data",
+        "activation": 0.4316564004105805,
+        "coefficient": -0.9444776889615648,
+        "contribution": -0.40768983948525295
+      },
+      {
+        "id": "R0006",
+        "source": "data",
+        "activation": 0.4648053678200895,
+        "coefficient": 0.025291985387742764,
+        "contribution": 0.011755850571050105
+      },
+      {
+        "id": "R0007",
+        "source": "data",
+        "activation": 0.9988187467981056,
+        "coefficient": -0.3802036766513169,
+        "contribution": -0.37975455984090045
+      },
+      {
+        "id": "R0008",
+        "source": "data",
+        "activation": 0.6696200229287349,
+        "coefficient": 0.40399367832957583,
+        "contribution": 0.2705222561461145
+      },
+      {
+        "id": "R0009",
+        "source": "data",
+        "activation": 0.8783139775843039,
+        "coefficient": -0.6301376465380483,
+        "contribution": -0.5534587027564453
+      },
+      {
+        "id": "R0010",
+        "source": "data",
+        "activation": 0.01996768376271818,
+        "coefficient": -0.38774356615279504,
+        "contribution": -0.007742340909967608
+      },
+      {
+        "id": "R0011",
+        "source": "data",
+        "activation": 0.030399248082223915,
+        "coefficient": -0.29229097427917883,
+        "contribution": -0.008885425839307686
+      },
+      {
+        "id": "R0012",
+        "source": "data",
+        "activation": 0.23613971731365924,
+        "coefficient": -0.9250469319305776,
+        "contribution": -0.21844032100795438
+      },
+      {
+        "id": "R0013",
+        "source": "data",
+        "activation": 0.7172385130658293,
+        "coefficient": 0.6694365203720867,
+        "contribution": 0.4801456544636382
+      },
+      {
+        "id": "R0014",
+        "source": "data",
+        "activation": 0.47991871054644797,
+        "coefficient": 0.38720630453195404,
+        "contribution": 0.18582755038643065
+      },
+      {
+        "id": "R0015",
+        "source": "data",
+        "activation": 1.0,
+        "coefficient": -0.15187591237288006,
+        "contribution": -0.15187591237288006
+      }
+    ]
+  }
+}
